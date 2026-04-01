@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer Analytics Dashboard — Foram Bhalsod</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --blue:#1a6fbf;--teal:#0d7a5c;--amber:#c97c1a;--red:#b83232;--purple:#534ab7;
+    --gray:#5c6b7a;--bg:#f0f2f5;--white:#ffffff;--dark:#1e2d3d;
+    --s-blue:#ddeeff;--s-teal:#d6f0e8;--s-amber:#fdf0d8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--dark);font-size:14px}
+  header{background:var(--dark);color:#fff;padding:18px 32px;display:flex;align-items:center;justify-content:space-between}
+  header h1{font-size:20px;font-weight:600;letter-spacing:-0.3px}
+  header p{font-size:12px;opacity:0.65;margin-top:3px}
+  .badge{background:var(--blue);color:#fff;border-radius:20px;padding:4px 12px;font-size:11px;font-weight:600}
+  .container{max-width:1300px;margin:0 auto;padding:24px 24px 40px}
+  .kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:24px}
+  .kpi{background:var(--white);border-radius:10px;padding:16px 18px;border-top:3px solid var(--blue)}
+  .kpi.teal{border-top-color:var(--teal)}
+  .kpi.amber{border-top-color:var(--amber)}
+  .kpi.red{border-top-color:var(--red)}
+  .kpi.purple{border-top-color:var(--purple)}
+  .kpi-label{font-size:11px;color:var(--gray);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:6px}
+  .kpi-value{font-size:26px;font-weight:700;line-height:1}
+  .kpi-sub{font-size:11px;color:var(--gray);margin-top:4px}
+  .chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+  .chart-grid.three{grid-template-columns:1fr 1fr 1fr}
+  .card{background:var(--white);border-radius:10px;padding:20px 22px}
+  .card h3{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #eef0f3}
+  .chart-wrap{position:relative;height:220px}
+  .insight-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+  .insight{background:var(--white);border-radius:10px;padding:14px 16px}
+  .i-tag{font-size:10px;font-weight:700;letter-spacing:0.06em;border-radius:4px;padding:2px 8px;display:inline-block;margin-bottom:8px}
+  .i-title{font-size:12px;font-weight:600;line-height:1.4;margin-bottom:6px}
+  .i-body{font-size:11px;color:var(--gray);line-height:1.5}
+  .rec-table{width:100%;border-collapse:collapse}
+  .rec-table th{background:var(--dark);color:#fff;padding:10px 14px;font-size:11px;text-align:left;font-weight:600}
+  .rec-table td{padding:10px 14px;font-size:12px;border-bottom:1px solid #eef0f3}
+  .rec-table tr:nth-child(even) td{background:#f8f9fb}
+  .pill{border-radius:12px;padding:2px 9px;font-size:10px;font-weight:600}
+  .pill-hi{background:#d6f0e8;color:#085041}
+  .pill-md{background:#fdf0d8;color:#633806}
+  footer{text-align:center;padding:16px;font-size:11px;color:var(--gray);border-top:1px solid #dde1e7;margin-top:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Customer Analytics Dashboard</h1>
+    <p>1,200 customers · Jan–Dec 2024 · Data Analyst Assessment</p>
+  </div>
+  <div style="text-align:right">
+    <div class="badge">Foram Bhalsod</div>
+    <p style="font-size:11px;opacity:0.55;margin-top:4px">MASc Computer Engineering</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- KPI Row -->
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-label">Total revenue</div>
+      <div class="kpi-value" style="color:var(--blue)">$112.6K</div>
+      <div class="kpi-sub">1,200 customers</div>
+    </div>
+    <div class="kpi teal">
+      <div class="kpi-label">Avg spend</div>
+      <div class="kpi-value" style="color:var(--teal)">$93.82</div>
+      <div class="kpi-sub">per customer</div>
+    </div>
+    <div class="kpi amber">
+      <div class="kpi-label">Churn rate</div>
+      <div class="kpi-value" style="color:var(--amber)">23.8%</div>
+      <div class="kpi-sub">285 churned</div>
+    </div>
+    <div class="kpi red">
+      <div class="kpi-label">Avg satisfaction</div>
+      <div class="kpi-value" style="color:var(--red)">3.41</div>
+      <div class="kpi-sub">out of 5.0</div>
+    </div>
+    <div class="kpi purple">
+      <div class="kpi-label">Email open rate</div>
+      <div class="kpi-value" style="color:var(--purple)">34.2%</div>
+      <div class="kpi-sub">avg across segments</div>
+    </div>
+  </div>
+
+  <!-- Charts Row 1 -->
+  <div class="chart-grid">
+    <div class="card">
+      <h3>Revenue by customer segment</h3>
+      <div class="chart-wrap"><canvas id="segRevChart"></canvas></div>
+    </div>
+    <div class="card">
+      <h3>Monthly revenue trend — 2024</h3>
+      <div class="chart-wrap"><canvas id="monthlyChart"></canvas></div>
+    </div>
+  </div>
+
+  <!-- Charts Row 2 -->
+  <div class="chart-grid three">
+    <div class="card">
+      <h3>Acquisition channel performance</h3>
+      <div class="chart-wrap"><canvas id="chanChart"></canvas></div>
+    </div>
+    <div class="card">
+      <h3>Churn rate by segment</h3>
+      <div class="chart-wrap"><canvas id="churnChart"></canvas></div>
+    </div>
+    <div class="card">
+      <h3>Product revenue breakdown</h3>
+      <div class="chart-wrap"><canvas id="prodChart"></canvas></div>
+    </div>
+  </div>
+
+  <!-- Insights -->
+  <div style="margin-bottom:12px;font-size:13px;font-weight:600;color:var(--gray)">Key insights</div>
+  <div class="insight-grid">
+    <div class="insight" style="border-top:3px solid var(--blue)">
+      <span class="i-tag" style="background:var(--s-blue);color:var(--blue)">INSIGHT 1</span>
+      <div class="i-title">Premium drives 42% of revenue from 22% of customers</div>
+      <div class="i-body">Extreme revenue concentration signals both strength and risk — this segment needs loyalty investment.</div>
+    </div>
+    <div class="insight" style="border-top:3px solid var(--red)">
+      <span class="i-tag" style="background:#fde8e8;color:var(--red)">INSIGHT 2</span>
+      <div class="i-title">Basic churn at 40% — 5× higher than Premium</div>
+      <div class="i-body">Satisfaction score is the strongest predictor. Every 1-point improvement correlates with measurably lower churn.</div>
+    </div>
+    <div class="insight" style="border-top:3px solid var(--amber)">
+      <span class="i-tag" style="background:var(--s-amber);color:var(--amber)">INSIGHT 3</span>
+      <div class="i-title">Referral = best LTV; Paid Ads = worst churn</div>
+      <div class="i-body">Referral customers spend more and stay longer. Paid Ads ROI is undermined by high churn from low-quality audiences.</div>
+    </div>
+    <div class="insight" style="border-top:3px solid var(--teal)">
+      <span class="i-tag" style="background:var(--s-teal);color:var(--teal)">INSIGHT 4</span>
+      <div class="i-title">Q4 revenue is 66% above Q1</div>
+      <div class="i-body">Premium cohort clusters purchases in Q4. Q1 is materially underperforming — a Q1 campaign could unlock $6K+ in recoverable revenue.</div>
+    </div>
+    <div class="insight" style="border-top:3px solid var(--purple)">
+      <span class="i-tag" style="background:#eeedfe;color:var(--purple)">INSIGHT 5</span>
+      <div class="i-title">Product D commands highest price + strong satisfaction</div>
+      <div class="i-body">At $119.99 with above-average ratings, Product D has upsell and bundle potential that is currently under-leveraged.</div>
+    </div>
+  </div>
+
+  <!-- Recommendations Table -->
+  <div class="card" style="margin-bottom:16px">
+    <h3>Business recommendations</h3>
+    <table class="rec-table">
+      <tr><th>#</th><th>Recommendation</th><th>Rationale</th><th>Priority</th><th>Est. Impact</th></tr>
+      <tr>
+        <td><strong>1</strong></td>
+        <td>Launch Premium loyalty programme + Standard→Premium upgrade campaign</td>
+        <td>42% revenue from 22% of base; Premium churns at only 8%</td>
+        <td><span class="pill pill-hi">High</span></td>
+        <td>+$12K ARR (5% migration)</td>
+      </tr>
+      <tr>
+        <td><strong>2</strong></td>
+        <td>30-day Basic onboarding email sequence + 14-day inactivity win-back trigger</td>
+        <td>40% Basic churn is the single largest revenue leakage point</td>
+        <td><span class="pill pill-hi">High</span></td>
+        <td>Retain ~42 customers/yr</td>
+      </tr>
+      <tr>
+        <td><strong>3</strong></td>
+        <td>Shift 20% of Paid Ads budget → referral incentive programme</td>
+        <td>Referral delivers highest LTV; Paid Ads delivers highest churn</td>
+        <td><span class="pill pill-hi">High</span></td>
+        <td>+15% avg customer LTV</td>
+      </tr>
+      <tr>
+        <td><strong>4</strong></td>
+        <td>Q1 promotional campaign: January renewal offers, February product bundles</td>
+        <td>Q4/Q1 revenue gap of 66% creates dangerous seasonal cash flow concentration</td>
+        <td><span class="pill pill-md">Medium</span></td>
+        <td>+25% Q1 YoY target</td>
+      </tr>
+      <tr>
+        <td><strong>5</strong></td>
+        <td>Post-purchase satisfaction survey within 48h; auto-escalate scores ≤ 2</td>
+        <td>r = −0.17 correlation: satisfaction is a measurable early-warning churn signal</td>
+        <td><span class="pill pill-md">Medium</span></td>
+        <td>Reduce churn 5–8 pp</td>
+      </tr>
+    </table>
+  </div>
+
+</div>
+
+<footer>Customer Analytics Assessment · Foram Bhalsod · bhalsodf@gmail.com · github.com/ForamBhalsod</footer>
+
+<script>
+const BLUE='#1a6fbf',TEAL='#0d7a5c',AMBER='#c97c1a',RED='#b83232',PURPLE='#534ab7',GRAY='#888';
+const defaults={responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{font:{size:11},boxWidth:12}},tooltip:{titleFont:{size:11},bodyFont:{size:11}}}};
+
+// Chart 1 — Segment revenue (grouped bar)
+new Chart(document.getElementById('segRevChart'),{
+  type:'bar',
+  data:{
+    labels:['Premium','Standard','Basic'],
+    datasets:[
+      {label:'Revenue ($)',data:[47532,46700,18347],backgroundColor:[BLUE,TEAL,AMBER],borderRadius:5,barThickness:42},
+    ]
+  },
+  options:{...defaults,scales:{y:{ticks:{callback:v=>'$'+v.toLocaleString()},grid:{color:'#f0f0f0'}},x:{grid:{display:false}}}}
+});
+
+// Chart 2 — Monthly trend
+new Chart(document.getElementById('monthlyChart'),{
+  type:'bar',
+  data:{
+    labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+    datasets:[
+      {type:'bar',label:'Revenue',data:[7200,6100,7800,8100,8600,8300,9200,8700,9100,12200,12400,11368],backgroundColor:BLUE+'55',borderRadius:4},
+      {type:'line',label:'Trend',data:[6800,7200,7600,8000,8400,8800,9200,9600,10000,10400,10800,11200],borderColor:RED,borderWidth:2,borderDash:[5,3],pointRadius:0,fill:false}
+    ]
+  },
+  options:{...defaults,scales:{y:{ticks:{callback:v=>'$'+v.toLocaleString()},grid:{color:'#f0f0f0'}},x:{grid:{display:false}}}}
+});
+
+// Chart 3 — Channel
+new Chart(document.getElementById('chanChart'),{
+  type:'bar',
+  data:{
+    labels:['Email','Social','Organic','Paid Ads','Referral'],
+    datasets:[{label:'Revenue ($)',data:[31600,24700,23100,20200,13000],backgroundColor:[BLUE,TEAL,AMBER,RED,PURPLE],borderRadius:5,barThickness:28}]
+  },
+  options:{...defaults,indexAxis:'y',scales:{x:{ticks:{callback:v=>'$'+v.toLocaleString()},grid:{color:'#f0f0f0'}},y:{grid:{display:false}}}}
+});
+
+// Chart 4 — Churn by segment
+new Chart(document.getElementById('churnChart'),{
+  type:'bar',
+  data:{
+    labels:['Premium','Standard','Basic'],
+    datasets:[{label:'Churn rate (%)',data:[8,19,40],backgroundColor:[TEAL,AMBER,RED],borderRadius:5,barThickness:42}]
+  },
+  options:{...defaults,scales:{y:{max:55,ticks:{callback:v=>v+'%'},grid:{color:'#f0f0f0'}},x:{grid:{display:false}}},plugins:{...defaults.plugins,annotation:{annotations:{line:{type:'line',yMin:23.8,yMax:23.8,borderColor:GRAY,borderWidth:1.5,borderDash:[4,3],label:{content:'Avg 23.8%',display:true,position:'end',font:{size:10}}}}}}}
+});
+
+// Chart 5 — Product revenue
+new Chart(document.getElementById('prodChart'),{
+  type:'doughnut',
+  data:{
+    labels:['Product A','Product B','Product C','Product D','Product E'],
+    datasets:[{data:[34200,24900,20100,17400,15980],backgroundColor:[BLUE,TEAL,AMBER,RED,PURPLE],borderWidth:2,borderColor:'#fff'}]
+  },
+  options:{...defaults,plugins:{legend:{position:'right',labels:{font:{size:10},boxWidth:10}}}}
+});
+</script>
+</body>
+</html>
