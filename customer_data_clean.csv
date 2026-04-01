@@ -1,0 +1,501 @@
+customer_id,age,gender,region,customer_segment,acquisition_channel,purchase_date,product_purchased,quantity,unit_price,total_spend,num_site_visits,avg_session_minutes,email_open_rate,satisfaction_score,churned,month,month_name,quarter,spend_per_visit,high_value
+CUST-0001,27,Male,North,Premium,Paid Ads,2024-07-21,Product B,3,89.99,274.960318,17,11.4,0.68,4.0,0,7,Jul,3,16.17,1
+CUST-0002,20,Other,East,Basic,Social Media,2024-02-14,Product A,3,49.99,41.47,3,3.9,0.22,3.0,0,2,Feb,1,13.82,0
+CUST-0003,32,Male,West,Standard,Organic Search,2024-11-18,Product E,3,64.99,60.11,11,9.4,0.21,3.0,0,11,Nov,4,5.46,0
+CUST-0004,53,Other,West,Standard,Social Media,2024-03-09,Product B,4,89.99,78.76,6,9.1,0.19,4.0,0,3,Mar,1,13.13,0
+CUST-0005,24,Other,East,Standard,Social Media,2024-10-24,Product C,1,29.99,31.23,7,10.2,0.28,5.0,0,10,Oct,4,4.46,0
+CUST-0006,57,Female,West,Standard,Organic Search,2024-04-15,Product C,3,29.99,75.84,14,7.5,0.33,4.0,0,4,Apr,2,5.42,0
+CUST-0007,37,Other,North,Premium,Social Media,2024-05-07,Product C,4,29.99,174.64,16,10.5,0.65,4.0,0,5,May,2,10.92,1
+CUST-0008,39,Female,South,Standard,Email,2024-08-17,Product B,1,89.99,61.65,8,4.6,0.44,3.0,0,8,Aug,3,7.71,0
+CUST-0009,49,Female,East,Basic,Organic Search,2024-08-03,Product B,3,89.99,48.43,7,5.2,0.15,3.0,1,8,Aug,3,6.92,0
+CUST-0010,62,Female,North,Standard,Paid Ads,2024-06-28,Product C,3,29.99,65.06,8,5.8,0.3,4.0,0,6,Jun,2,8.13,0
+CUST-0011,62,Other,South,Standard,Paid Ads,2024-12-06,Product D,1,119.99,25.36,9,5.7,0.41,4.0,1,12,Dec,4,2.82,0
+CUST-0012,36,Other,South,Basic,Email,2024-07-16,Product A,1,49.99,50.05,5,1.1,0.22,3.0,0,7,Jul,3,10.01,0
+CUST-0013,49,Female,West,Basic,Email,2024-01-31,Product C,1,29.99,37.84,3,1.3,0.24,3.0,1,1,Jan,1,12.61,0
+CUST-0014,28,Other,West,Premium,Organic Search,2024-08-17,Product D,1,119.99,189.88,18,11.1,0.47,5.0,0,8,Aug,3,10.55,1
+CUST-0015,63,Male,North,Premium,Social Media,2024-07-31,Product C,5,29.99,167.39,18,14.0,0.45,4.0,0,7,Jul,3,9.3,1
+CUST-0016,27,Female,East,Premium,Referral,2024-04-28,Product A,2,49.99,191.32,14,11.9,0.53,3.0,0,4,Apr,2,13.67,1
+CUST-0017,27,Other,West,Standard,Social Media,2024-08-02,Product C,2,29.99,78.18,5,4.0,0.22,3.0,0,8,Aug,3,15.64,0
+CUST-0018,47,Other,West,Standard,Email,2024-12-14,Product B,2,89.99,108.83,12,10.4,0.2,4.0,0,12,Dec,4,9.07,0
+CUST-0019,21,Male,South,Basic,Paid Ads,2024-04-07,Product C,2,29.99,52.53,2,4.2,0.28,3.0,1,4,Apr,2,26.26,0
+CUST-0020,18,Male,West,Premium,Social Media,2024-10-17,Product A,1,49.99,190.38,17,13.9,0.54,4.0,0,10,Oct,4,11.2,1
+CUST-0021,27,Female,South,Basic,Paid Ads,2024-11-20,Product C,4,29.99,35.73,4,3.4,0.05,3.0,1,11,Nov,4,8.93,0
+CUST-0022,48,Female,South,Standard,Organic Search,2024-09-04,Product A,2,49.99,120.73,9,5.5,0.41,3.0,0,9,Sep,3,13.41,1
+CUST-0023,51,Male,East,Standard,Social Media,2024-01-12,Product E,3,64.99,71.97,8,6.9,0.35,5.0,0,1,Jan,1,9.0,0
+CUST-0024,59,Male,North,Basic,Organic Search,2024-02-16,Product B,1,89.99,26.86,2,5.6,0.2,3.0,0,2,Feb,1,13.43,0
+CUST-0025,58,Male,North,Standard,Email,2024-04-24,Product A,2,49.99,101.25,7,5.3,0.28,4.0,0,4,Apr,2,14.46,0
+CUST-0026,65,Female,South,Basic,Organic Search,2024-04-26,Product A,2,49.99,53.0,4,7.5,0.16,3.0,1,4,Apr,2,13.25,0
+CUST-0027,34,Female,South,Premium,Email,2024-04-09,Product E,3,64.99,131.54,17,11.3,0.5,4.0,0,4,Apr,2,7.74,1
+CUST-0028,23,Other,North,Basic,Email,2024-04-22,Product B,4,89.99,46.31,5,6.3,0.27,3.0,1,4,Apr,2,9.26,0
+CUST-0029,48,Female,West,Basic,Paid Ads,2024-11-30,Product C,2,29.99,37.15,7,1.0,0.14,3.0,1,11,Nov,4,5.31,0
+CUST-0030,48,Other,East,Basic,Social Media,2024-04-01,Product D,2,119.99,26.08,3,3.5,0.17,3.0,0,4,Apr,2,8.69,0
+CUST-0031,47,Male,South,Basic,Organic Search,2024-07-24,Product A,1,49.99,51.63,5,3.7,0.35,3.0,0,7,Jul,3,10.33,0
+CUST-0032,55,Other,East,Basic,Email,2024-08-26,Product D,1,119.99,50.09,8,4.1,0.14,3.0,0,8,Aug,3,6.26,0
+CUST-0033,27,Male,North,Basic,Email,2024-10-07,Product D,1,119.99,44.86,6,3.9,0.11,2.0,0,10,Oct,4,7.48,0
+CUST-0034,45,Male,East,Premium,Organic Search,2024-04-09,Product B,2,89.99,65.39,12,11.6,0.58,4.0,0,4,Apr,2,5.45,0
+CUST-0035,34,Female,North,Premium,Organic Search,2024-10-05,Product C,2,29.99,83.17,17,12.4,0.58,5.0,0,10,Oct,4,4.89,0
+CUST-0036,70,Male,South,Standard,Referral,2024-09-13,Product C,5,29.99,90.23,14,5.8,0.35,3.0,1,9,Sep,3,6.44,0
+CUST-0037,67,Female,West,Standard,Email,2024-03-17,Product B,1,89.99,83.81,9,6.9,0.29,4.0,1,3,Mar,1,9.31,0
+CUST-0038,68,Male,South,Standard,Organic Search,2024-02-24,Product D,1,119.99,73.41,17,7.0,0.31,4.0,0,2,Feb,1,4.32,0
+CUST-0039,53,Other,South,Standard,Referral,2024-01-15,Product E,2,64.99,100.76,7,3.1,0.33,4.0,0,1,Jan,1,14.39,0
+CUST-0040,62,Other,East,Standard,Social Media,2024-05-21,Product E,2,64.99,96.25,6,4.3,0.35,2.0,0,5,May,2,16.04,0
+CUST-0041,53,Male,North,Standard,Organic Search,2024-04-13,Product E,2,64.99,53.71,5,10.2,0.26,3.0,0,4,Apr,2,10.74,0
+CUST-0042,45,Other,East,Standard,Paid Ads,2024-02-07,Product C,5,29.99,70.11,16,11.0,0.3,2.0,0,2,Feb,1,4.38,0
+CUST-0043,27,Female,North,Basic,Paid Ads,2024-05-09,Product D,3,119.99,30.56,1,3.5,0.12,3.0,0,5,May,2,30.56,0
+CUST-0044,28,Female,South,Standard,Paid Ads,2024-12-07,Product C,2,29.99,96.2,7,5.4,0.33,4.0,0,12,Dec,4,13.74,0
+CUST-0045,30,Female,South,Standard,Social Media,2024-07-01,Product A,5,49.99,106.08,12,7.1,0.34,4.0,0,7,Jul,3,8.84,0
+CUST-0046,42,Male,West,Basic,Email,2024-06-18,Product B,1,89.99,60.8,3,5.1,0.25,3.0,0,6,Jun,2,20.27,0
+CUST-0047,23,Female,West,Premium,Paid Ads,2024-05-15,Product A,2,49.99,52.08,16,11.9,0.43,3.0,0,5,May,2,3.26,0
+CUST-0048,43,Female,North,Basic,Referral,2024-03-17,Product C,1,29.99,41.12,1,5.9,0.18,3.0,0,3,Mar,1,41.12,0
+CUST-0049,69,Male,West,Standard,Organic Search,2024-12-18,Product E,6,64.99,64.11,6,5.4,0.31,4.0,0,12,Dec,4,10.68,0
+CUST-0050,23,Female,North,Premium,Social Media,2024-11-07,Product C,4,29.99,157.32,20,11.9,0.45,3.0,0,11,Nov,4,7.87,1
+CUST-0051,35,Male,South,Basic,Social Media,2024-11-14,Product A,2,49.99,39.2,1,4.2,0.11,3.0,1,11,Nov,4,39.2,0
+CUST-0052,21,Female,North,Basic,Social Media,2024-04-02,Product A,1,49.99,44.82,1,3.2,0.12,4.0,1,4,Apr,2,44.82,0
+CUST-0053,50,Male,South,Basic,Social Media,2024-12-10,Product A,4,49.99,57.28,5,4.7,0.15,3.0,1,12,Dec,4,11.46,0
+CUST-0054,64,Male,West,Standard,Email,2024-09-15,Product E,4,64.99,101.83,12,1.4,0.27,3.0,0,9,Sep,3,8.49,0
+CUST-0055,60,Male,South,Basic,Referral,2024-09-10,Product A,5,49.99,40.84,3,1.0,0.28,3.0,0,9,Sep,3,13.61,0
+CUST-0056,39,Female,East,Premium,Email,2024-04-11,Product B,1,89.99,129.1,20,14.2,0.53,4.0,0,4,Apr,2,6.46,1
+CUST-0057,26,Male,West,Basic,Referral,2024-01-08,Product A,4,49.99,67.34,4,4.9,0.2,3.0,1,1,Jan,1,16.84,0
+CUST-0058,50,Male,South,Standard,Paid Ads,2024-12-09,Product A,4,49.99,58.18,10,5.0,0.31,4.0,0,12,Dec,4,5.82,0
+CUST-0059,35,Female,East,Basic,Social Media,2024-08-16,Product A,1,49.99,25.39,4,3.5,0.12,2.0,1,8,Aug,3,6.35,0
+CUST-0060,20,Female,East,Basic,Organic Search,2024-06-07,Product A,4,49.99,42.8,1,4.5,0.3,2.0,1,6,Jun,2,42.8,0
+CUST-0061,33,Other,East,Standard,Referral,2024-09-15,Product C,2,29.99,83.39,9,5.6,0.33,3.0,0,9,Sep,3,9.27,0
+CUST-0062,43,Male,West,Basic,Paid Ads,2024-01-12,Product A,1,49.99,20.98,1,1.0,0.31,3.0,1,1,Jan,1,20.98,0
+CUST-0063,66,Male,South,Standard,Social Media,2024-06-15,Product B,3,89.99,62.54,11,6.6,0.28,4.0,0,6,Jun,2,5.69,0
+CUST-0064,70,Other,West,Standard,Paid Ads,2024-09-19,Product C,4,29.99,76.83,9,7.3,0.36,4.0,0,9,Sep,3,8.54,0
+CUST-0065,70,Male,West,Standard,Social Media,2024-12-17,Product A,3,49.99,169.92,7,9.4,0.29,3.0,0,12,Dec,4,24.27,1
+CUST-0066,19,Other,West,Premium,Social Media,2024-01-22,Product C,1,29.99,198.25,17,12.3,0.56,4.0,0,1,Jan,1,11.66,1
+CUST-0067,58,Male,West,Standard,Paid Ads,2024-01-10,Product A,6,49.99,101.55,7,4.8,0.31,4.0,0,1,Jan,1,14.51,0
+CUST-0068,60,Female,West,Premium,Social Media,2024-09-26,Product E,4,64.99,144.04,17,9.2,0.72,5.0,1,9,Sep,3,8.47,1
+CUST-0069,64,Male,East,Basic,Paid Ads,2024-04-15,Product C,3,29.99,46.95,6,3.0,0.04,3.0,1,4,Apr,2,7.82,0
+CUST-0070,61,Male,South,Premium,Paid Ads,2024-05-27,Product C,3,29.99,141.52,17,11.0,0.67,5.0,0,5,May,2,8.32,1
+CUST-0071,34,Male,North,Premium,Email,2024-11-29,Product C,3,29.99,209.4,21,8.3,0.54,4.0,0,11,Nov,4,9.97,1
+CUST-0072,35,Female,South,Standard,Paid Ads,2024-12-10,Product B,1,89.99,63.8,10,7.7,0.47,3.0,1,12,Dec,4,6.38,0
+CUST-0073,47,Male,South,Premium,Organic Search,2024-08-26,Product B,1,89.99,164.51,22,14.2,0.63,5.0,0,8,Aug,3,7.48,1
+CUST-0074,19,Female,South,Standard,Paid Ads,2024-05-28,Product C,2,29.99,115.9,6,8.2,0.28,3.0,0,5,May,2,19.32,1
+CUST-0075,31,Female,South,Standard,Referral,2024-04-17,Product C,1,29.99,83.01,8,6.5,0.38,4.0,1,4,Apr,2,10.38,0
+CUST-0076,56,Female,East,Premium,Paid Ads,2024-11-19,Product C,1,29.99,200.83,14,14.9,0.5,4.0,0,11,Nov,4,14.34,1
+CUST-0077,19,Male,South,Basic,Paid Ads,2024-03-22,Product E,2,64.99,62.85,2,4.9,0.09,3.0,1,3,Mar,1,31.42,0
+CUST-0078,40,Female,South,Standard,Paid Ads,2024-07-11,Product B,3,89.99,113.88,5,5.2,0.28,4.0,0,7,Jul,3,22.78,1
+CUST-0079,30,Other,West,Standard,Referral,2024-01-07,Product B,6,89.99,87.55,9,5.5,0.26,4.0,0,1,Jan,1,9.73,0
+CUST-0080,41,Other,West,Premium,Email,2024-08-07,Product A,4,49.99,147.24,23,7.5,0.43,3.0,0,8,Aug,3,6.4,1
+CUST-0081,58,Female,North,Standard,Paid Ads,2024-03-17,Product A,5,49.99,66.07,12,3.1,0.35,3.0,0,3,Mar,1,5.51,0
+CUST-0082,19,Male,South,Basic,Email,2024-11-19,Product B,3,89.99,31.06,4,4.9,0.13,2.0,0,11,Nov,4,7.76,0
+CUST-0083,64,Male,West,Standard,Paid Ads,2024-07-29,Product B,5,89.99,88.81,2,6.2,0.26,4.0,0,7,Jul,3,44.4,0
+CUST-0084,28,Other,East,Premium,Email,2024-08-29,Product C,2,29.99,130.01,18,8.9,0.55,4.0,0,8,Aug,3,7.22,1
+CUST-0085,43,Other,North,Basic,Social Media,2024-12-01,Product B,5,89.99,53.34,4,3.2,0.22,3.0,1,12,Dec,4,13.34,0
+CUST-0086,22,Female,East,Standard,Paid Ads,2024-04-16,Product C,2,29.99,66.6,12,11.3,0.37,4.0,0,4,Apr,2,5.55,0
+CUST-0087,45,Female,South,Standard,Social Media,2024-03-12,Product D,1,119.99,83.77,8,8.4,0.33,2.0,0,3,Mar,1,10.47,0
+CUST-0088,41,Female,East,Standard,Email,2024-05-12,Product C,2,29.99,125.8,8,4.5,0.21,4.0,0,5,May,2,15.72,1
+CUST-0089,65,Other,South,Standard,Paid Ads,2024-09-25,Product A,1,49.99,111.37,9,4.6,0.31,4.0,0,9,Sep,3,12.37,1
+CUST-0090,26,Female,North,Standard,Email,2024-12-17,Product C,1,29.99,73.34,10,11.2,0.29,3.0,0,12,Dec,4,7.33,0
+CUST-0091,42,Male,East,Basic,Paid Ads,2024-07-23,Product B,1,89.99,50.45,6,3.6,0.22,4.0,0,7,Jul,3,8.41,0
+CUST-0092,20,Male,East,Standard,Email,2024-08-05,Product A,2,49.99,132.33,7,8.3,0.34,4.0,0,8,Aug,3,18.9,1
+CUST-0093,43,Male,West,Basic,Email,2024-09-27,Product A,2,49.99,68.17,1,5.9,0.24,3.0,0,9,Sep,3,68.17,0
+CUST-0094,51,Female,East,Basic,Email,2024-12-15,Product D,2,119.99,45.16,1,5.6,0.2,3.0,1,12,Dec,4,45.16,0
+CUST-0095,53,Other,West,Basic,Email,2024-01-21,Product C,5,29.99,62.0,1,5.0,0.18,3.0,1,1,Jan,1,62.0,0
+CUST-0096,26,Male,North,Standard,Email,2024-11-16,Product B,2,89.99,102.13,9,9.0,0.34,3.0,0,11,Nov,4,11.35,0
+CUST-0097,51,Other,North,Basic,Email,2024-10-25,Product A,3,49.99,22.5,3,3.9,0.18,4.0,1,10,Oct,4,7.5,0
+CUST-0098,47,Male,North,Standard,Organic Search,2024-05-22,Product E,2,64.99,67.5,8,7.5,0.31,3.0,0,5,May,2,8.44,0
+CUST-0099,19,Other,East,Basic,Email,2024-07-29,Product A,4,49.99,53.41,2,7.1,0.02,3.0,0,7,Jul,3,26.7,0
+CUST-0100,23,Other,South,Standard,Email,2024-05-11,Product A,4,49.99,89.98,6,4.1,0.26,4.0,0,5,May,2,15.0,0
+CUST-0101,63,Other,North,Premium,Organic Search,2024-08-03,Product B,2,89.99,156.68,21,13.6,0.4,4.0,0,8,Aug,3,7.46,1
+CUST-0102,31,Male,West,Basic,Email,2024-09-10,Product C,3,29.99,65.98,9,1.0,0.24,4.0,0,9,Sep,3,7.33,0
+CUST-0103,66,Female,North,Basic,Email,2024-05-31,Product B,2,89.99,66.16,4,5.0,0.23,3.0,1,5,May,2,16.54,0
+CUST-0104,60,Other,South,Standard,Organic Search,2024-01-29,Product C,2,29.99,102.15,9,9.0,0.2,3.0,0,1,Jan,1,11.35,0
+CUST-0105,44,Female,East,Basic,Referral,2024-01-27,Product C,3,29.99,44.49,11,3.2,0.16,3.0,0,1,Jan,1,4.04,0
+CUST-0106,23,Male,West,Premium,Email,2024-03-25,Product A,1,49.99,162.64,16,14.8,0.55,4.0,0,3,Mar,1,10.16,1
+CUST-0107,60,Male,North,Basic,Social Media,2024-07-12,Product A,4,49.99,54.98,4,5.2,0.04,4.0,0,7,Jul,3,13.74,0
+CUST-0108,23,Female,North,Standard,Email,2024-06-28,Product D,1,119.99,103.36,7,5.7,0.26,4.0,0,6,Jun,2,14.77,0
+CUST-0109,67,Female,North,Premium,Social Media,2024-06-07,Product B,3,89.99,274.960318,19,12.0,0.48,4.0,0,6,Jun,2,14.47,1
+CUST-0110,30,Other,South,Premium,Paid Ads,2024-06-14,Product C,3,29.99,164.96,13,12.6,0.64,4.0,0,6,Jun,2,12.69,1
+CUST-0111,20,Other,South,Basic,Referral,2024-07-11,Product E,1,64.99,18.91,3,3.9,0.17,3.0,1,7,Jul,3,6.3,0
+CUST-0112,56,Other,West,Basic,Email,2024-06-22,Product A,4,49.99,70.43,7,3.4,0.18,2.0,1,6,Jun,2,10.06,0
+CUST-0113,35,Male,North,Standard,Email,2024-06-01,Product C,4,29.99,85.54,9,9.3,0.22,4.0,1,6,Jun,2,9.5,0
+CUST-0114,70,Female,West,Standard,Email,2024-04-29,Product E,2,64.99,90.89,12,9.0,0.41,4.0,1,4,Apr,2,7.57,0
+CUST-0115,70,Female,South,Basic,Paid Ads,2024-09-09,Product B,2,89.99,52.99,2,1.0,0.26,3.0,1,9,Sep,3,26.5,0
+CUST-0116,56,Male,East,Standard,Email,2024-04-30,Product C,5,29.99,106.85,11,5.9,0.36,4.0,0,4,Apr,2,9.71,0
+CUST-0117,43,Female,East,Basic,Organic Search,2024-03-22,Product C,2,29.99,51.93,7,3.9,0.14,3.0,1,3,Mar,1,7.42,0
+CUST-0118,45,Female,East,Standard,Referral,2024-02-23,Product D,2,119.99,57.24,10,7.6,0.24,4.0,0,2,Feb,1,5.72,0
+CUST-0119,29,Other,South,Standard,Email,2024-04-29,Product A,3,49.99,80.67,7,10.6,0.36,3.0,1,4,Apr,2,11.52,0
+CUST-0120,67,Male,West,Standard,Email,2024-05-30,Product E,5,64.99,132.82,13,3.8,0.3,3.0,0,5,May,2,10.22,1
+CUST-0121,33,Female,South,Standard,Organic Search,2024-04-05,Product C,2,29.99,80.18,7,8.0,0.26,3.0,0,4,Apr,2,11.45,0
+CUST-0122,43,Other,West,Basic,Organic Search,2024-05-08,Product D,4,119.99,65.86,1,2.4,0.21,2.0,0,5,May,2,65.86,0
+CUST-0123,20,Female,South,Premium,Referral,2024-02-22,Product B,4,89.99,186.64,16,9.0,0.67,5.0,1,2,Feb,1,11.66,1
+CUST-0124,36,Male,West,Basic,Social Media,2024-04-29,Product B,3,89.99,39.35,4,5.7,0.15,3.0,1,4,Apr,2,9.84,0
+CUST-0125,50,Male,North,Basic,Organic Search,2024-04-01,Product C,1,29.99,48.75,4,6.4,0.09,3.0,0,4,Apr,2,12.19,0
+CUST-0126,31,Other,North,Standard,Email,2024-01-20,Product C,2,29.99,54.13,7,7.1,0.2,3.0,0,1,Jan,1,7.73,0
+CUST-0127,70,Male,East,Premium,Social Media,2024-01-06,Product B,4,89.99,101.63,18,10.9,0.46,4.0,0,1,Jan,1,5.65,0
+CUST-0128,20,Other,East,Basic,Email,2024-09-10,Product C,1,29.99,40.5,3,3.9,0.26,2.0,0,9,Sep,3,13.5,0
+CUST-0129,58,Female,East,Basic,Email,2024-09-30,Product A,2,49.99,52.11,1,7.7,0.16,4.0,1,9,Sep,3,52.11,0
+CUST-0130,44,Female,North,Basic,Organic Search,2024-01-27,Product A,4,49.99,45.41,1,5.4,0.05,2.0,1,1,Jan,1,45.41,0
+CUST-0131,43,Male,East,Standard,Social Media,2024-07-26,Product B,2,89.99,40.86,11,7.0,0.45,2.0,0,7,Jul,3,3.71,0
+CUST-0132,54,Other,South,Basic,Paid Ads,2024-07-05,Product C,5,29.99,67.9,3,3.5,0.3,3.0,0,7,Jul,3,22.63,0
+CUST-0133,23,Female,South,Premium,Paid Ads,2024-10-20,Product B,1,89.99,183.82,17,9.1,0.78,4.0,0,10,Oct,4,10.81,1
+CUST-0134,51,Male,East,Basic,Email,2024-03-28,Product C,4,29.99,41.04,7,5.1,0.21,3.0,0,3,Mar,1,5.86,0
+CUST-0135,26,Female,North,Premium,Organic Search,2024-01-23,Product D,2,119.99,178.9,15,13.9,0.49,4.0,0,1,Jan,1,11.93,1
+CUST-0136,63,Other,West,Standard,Organic Search,2024-11-13,Product A,1,49.99,78.27,9,7.7,0.35,5.0,0,11,Nov,4,8.7,0
+CUST-0137,57,Other,South,Basic,Email,2024-04-10,Product C,3,29.99,35.04,3,4.9,0.28,4.0,0,4,Apr,2,11.68,0
+CUST-0138,42,Male,East,Basic,Email,2024-07-02,Product E,2,64.99,41.23,7,3.8,0.26,2.0,1,7,Jul,3,5.89,0
+CUST-0139,60,Female,West,Standard,Organic Search,2024-06-14,Product A,4,49.99,103.4,8,7.6,0.35,3.0,1,6,Jun,2,12.92,0
+CUST-0140,37,Male,South,Basic,Paid Ads,2024-10-25,Product A,5,49.99,17.89,1,1.0,0.13,2.0,1,10,Oct,4,17.89,0
+CUST-0141,18,Female,West,Standard,Referral,2024-11-12,Product A,4,49.99,80.29,7,7.5,0.27,5.0,0,11,Nov,4,11.47,0
+CUST-0142,69,Female,East,Standard,Email,2024-08-30,Product B,4,89.99,49.9,14,7.0,0.48,4.0,0,8,Aug,3,3.56,0
+CUST-0143,20,Male,West,Basic,Organic Search,2024-11-21,Product C,4,29.99,74.48,1,3.0,0.05,3.0,1,11,Nov,4,74.48,0
+CUST-0144,66,Male,West,Basic,Referral,2024-09-15,Product D,2,119.99,53.74,1,4.4,0.18,3.0,0,9,Sep,3,53.74,0
+CUST-0145,30,Male,West,Standard,Organic Search,2024-03-08,Product B,3,89.99,60.25,9,6.5,0.42,4.0,0,3,Mar,1,6.69,0
+CUST-0146,22,Female,East,Standard,Email,2024-06-28,Product A,2,49.99,88.42,9,9.5,0.41,3.0,0,6,Jun,2,9.82,0
+CUST-0147,34,Male,East,Standard,Organic Search,2024-09-14,Product B,3,89.99,86.87,6,8.3,0.18,3.0,0,9,Sep,3,14.48,0
+CUST-0148,41,Female,North,Basic,Organic Search,2024-01-19,Product E,4,64.99,53.84,6,3.1,0.26,3.0,1,1,Jan,1,8.97,0
+CUST-0149,28,Female,South,Basic,Organic Search,2024-05-15,Product A,5,49.99,63.13,2,4.4,0.21,2.0,1,5,May,2,31.56,0
+CUST-0150,34,Female,West,Basic,Email,2024-10-01,Product E,1,64.99,65.65,2,3.0,0.14,4.0,0,10,Oct,4,32.83,0
+CUST-0151,41,Male,East,Standard,Paid Ads,2024-06-18,Product E,1,64.99,78.69,4,10.3,0.29,4.0,0,6,Jun,2,19.67,0
+CUST-0152,70,Other,North,Premium,Email,2024-09-21,Product A,4,49.99,274.96,18,13.1,0.45,5.0,0,9,Sep,3,15.28,1
+CUST-0153,64,Female,North,Standard,Organic Search,2024-01-01,Product D,2,119.99,42.51,6,5.0,0.38,4.0,0,1,Jan,1,7.08,0
+CUST-0154,21,Other,North,Basic,Organic Search,2024-03-08,Product A,4,49.99,27.74,7,4.6,0.28,3.0,0,3,Mar,1,3.96,0
+CUST-0155,37,Male,North,Basic,Paid Ads,2024-02-24,Product B,3,89.99,43.79,1,1.2,0.15,2.0,0,2,Feb,1,43.79,0
+CUST-0156,41,Other,East,Standard,Email,2024-11-15,Product B,1,89.99,129.88,9,10.3,0.41,4.0,0,11,Nov,4,14.43,1
+CUST-0157,46,Female,East,Standard,Social Media,2024-02-19,Product A,4,49.99,41.56,8,7.8,0.35,3.0,1,2,Feb,1,5.2,0
+CUST-0158,21,Other,West,Basic,Social Media,2024-11-26,Product E,4,64.99,40.23,2,5.2,0.21,4.0,0,11,Nov,4,20.11,0
+CUST-0159,33,Male,South,Standard,Email,2024-03-25,Product C,4,29.99,31.2,9,7.0,0.29,3.0,0,3,Mar,1,3.47,0
+CUST-0160,21,Male,East,Standard,Email,2024-02-23,Product B,5,89.99,78.04,4,5.6,0.42,5.0,1,2,Feb,1,19.51,0
+CUST-0161,70,Other,South,Standard,Paid Ads,2024-11-09,Product C,1,29.99,82.74,12,4.3,0.31,4.0,1,11,Nov,4,6.9,0
+CUST-0162,63,Other,South,Basic,Organic Search,2024-10-02,Product C,2,29.99,40.4,1,6.2,0.14,2.0,1,10,Oct,4,40.4,0
+CUST-0163,29,Other,South,Standard,Email,2024-04-25,Product C,1,29.99,109.84,6,5.9,0.36,3.0,0,4,Apr,2,18.31,1
+CUST-0164,63,Other,North,Standard,Referral,2024-01-27,Product A,3,49.99,46.44,5,9.6,0.24,4.0,0,1,Jan,1,9.29,0
+CUST-0165,36,Male,North,Standard,Referral,2024-11-24,Product C,2,29.99,63.07,6,7.3,0.31,3.0,0,11,Nov,4,10.51,0
+CUST-0166,33,Female,North,Premium,Social Media,2024-04-13,Product B,2,89.99,164.72,16,7.9,0.58,5.0,0,4,Apr,2,10.3,1
+CUST-0167,42,Female,East,Basic,Referral,2024-11-18,Product C,3,29.99,29.86,7,3.6,0.24,2.0,0,11,Nov,4,4.27,0
+CUST-0168,19,Female,West,Premium,Social Media,2024-08-11,Product B,2,89.99,217.94,19,12.6,0.37,5.0,0,8,Aug,3,11.47,1
+CUST-0169,54,Female,West,Basic,Social Media,2024-03-28,Product C,1,29.99,58.32,4,3.9,0.05,3.0,1,3,Mar,1,14.58,0
+CUST-0170,62,Male,East,Basic,Email,2024-01-15,Product B,2,89.99,45.21,4,6.8,0.18,3.0,1,1,Jan,1,11.3,0
+CUST-0171,22,Other,West,Basic,Organic Search,2024-10-29,Product D,1,119.99,18.44,1,1.7,0.18,3.0,0,10,Oct,4,18.44,0
+CUST-0172,66,Male,West,Standard,Social Media,2024-12-30,Product B,2,89.99,136.99,12,7.7,0.21,3.0,0,12,Dec,4,11.42,1
+CUST-0173,70,Other,West,Standard,Social Media,2024-11-19,Product D,3,119.99,141.68,9,9.3,0.35,4.0,0,11,Nov,4,15.74,1
+CUST-0174,36,Male,East,Standard,Organic Search,2024-06-12,Product E,2,64.99,78.68,9,5.9,0.43,4.0,0,6,Jun,2,8.74,0
+CUST-0175,38,Female,North,Standard,Organic Search,2024-11-04,Product C,1,29.99,96.13,7,5.3,0.31,4.0,0,11,Nov,4,13.73,0
+CUST-0176,45,Male,West,Standard,Referral,2024-09-22,Product A,2,49.99,66.65,9,7.8,0.4,3.0,0,9,Sep,3,7.41,0
+CUST-0177,54,Male,West,Basic,Referral,2024-05-27,Product C,3,29.99,21.06,3,3.9,0.14,4.0,1,5,May,2,7.02,0
+CUST-0178,40,Other,West,Standard,Email,2024-09-08,Product B,4,89.99,69.37,10,7.4,0.3,5.0,1,9,Sep,3,6.94,0
+CUST-0179,50,Male,North,Premium,Email,2024-05-13,Product E,1,64.99,195.12,22,12.0,0.56,4.0,0,5,May,2,8.87,1
+CUST-0180,28,Other,South,Basic,Social Media,2024-02-26,Product C,3,29.99,37.36,1,4.2,0.25,2.0,0,2,Feb,1,37.36,0
+CUST-0181,58,Male,West,Standard,Social Media,2024-06-16,Product B,1,89.99,106.21,8,7.1,0.34,5.0,0,6,Jun,2,13.28,0
+CUST-0182,59,Male,South,Standard,Social Media,2024-01-13,Product C,2,29.99,78.32,5,6.5,0.16,4.0,0,1,Jan,1,15.66,0
+CUST-0183,58,Other,South,Premium,Email,2024-04-29,Product B,4,89.99,211.69,16,12.0,0.58,4.0,0,4,Apr,2,13.23,1
+CUST-0184,40,Other,West,Premium,Social Media,2024-10-24,Product A,1,49.99,189.6,17,13.3,0.4,5.0,0,10,Oct,4,11.15,1
+CUST-0185,28,Female,North,Standard,Email,2024-08-25,Product D,1,119.99,67.46,5,6.0,0.23,3.0,0,8,Aug,3,13.49,0
+CUST-0186,50,Other,East,Basic,Paid Ads,2024-04-08,Product A,4,49.99,47.75,2,3.1,0.23,4.0,1,4,Apr,2,23.88,0
+CUST-0187,33,Female,East,Basic,Email,2024-06-16,Product A,2,49.99,39.68,4,3.0,0.17,2.0,0,6,Jun,2,9.92,0
+CUST-0188,28,Other,West,Standard,Email,2024-12-02,Product C,1,29.99,98.47,8,7.7,0.21,5.0,1,12,Dec,4,12.31,0
+CUST-0189,45,Female,North,Premium,Referral,2024-05-20,Product A,4,49.99,271.23,20,13.7,0.57,5.0,0,5,May,2,13.56,1
+CUST-0190,20,Other,South,Standard,Paid Ads,2024-01-07,Product A,4,49.99,70.77,9,8.5,0.32,4.0,0,1,Jan,1,7.86,0
+CUST-0191,47,Female,North,Standard,Social Media,2024-01-12,Product C,2,29.99,85.56,9,7.5,0.17,4.0,1,1,Jan,1,9.51,0
+CUST-0192,32,Male,South,Premium,Email,2024-12-07,Product A,4,49.99,218.55,14,14.0,0.52,5.0,0,12,Dec,4,15.61,1
+CUST-0193,59,Female,East,Standard,Social Media,2024-03-04,Product B,1,89.99,97.14,10,7.6,0.31,5.0,0,3,Mar,1,9.71,0
+CUST-0194,68,Female,East,Premium,Organic Search,2024-07-23,Product C,3,29.99,201.18,15,12.5,0.5,5.0,0,7,Jul,3,13.41,1
+CUST-0195,57,Female,West,Premium,Email,2024-07-28,Product A,2,49.99,222.72,21,11.7,0.54,3.0,0,7,Jul,3,10.61,1
+CUST-0196,42,Other,West,Standard,Social Media,2024-09-07,Product A,1,49.99,84.96,6,3.7,0.36,4.0,0,9,Sep,3,14.16,0
+CUST-0197,51,Other,East,Basic,Social Media,2024-06-27,Product A,3,49.99,48.46,6,4.8,0.26,2.0,1,6,Jun,2,8.08,0
+CUST-0198,58,Other,West,Standard,Email,2024-07-08,Product A,1,49.99,67.95,9,10.3,0.26,4.0,0,7,Jul,3,7.55,0
+CUST-0199,43,Male,East,Standard,Organic Search,2024-09-20,Product A,2,49.99,127.29,11,5.3,0.37,3.0,0,9,Sep,3,11.57,1
+CUST-0200,35,Other,North,Standard,Email,2024-07-14,Product C,1,29.99,96.15,2,7.0,0.25,4.0,0,7,Jul,3,48.08,0
+CUST-0201,55,Male,North,Standard,Referral,2024-05-15,Product A,1,49.99,125.49,3,6.8,0.29,1.0,1,5,May,2,41.83,1
+CUST-0202,47,Male,South,Basic,Paid Ads,2024-04-18,Product E,2,64.99,50.38,4,4.5,0.21,2.0,1,4,Apr,2,12.6,0
+CUST-0203,59,Female,South,Standard,Email,2024-10-14,Product C,4,29.99,125.53,12,5.9,0.35,3.0,0,10,Oct,4,10.46,1
+CUST-0204,36,Male,South,Premium,Organic Search,2024-10-07,Product C,5,29.99,138.23,15,11.9,0.56,4.0,0,10,Oct,4,9.22,1
+CUST-0205,63,Other,North,Standard,Paid Ads,2024-07-11,Product C,4,29.99,125.06,10,6.5,0.37,3.0,0,7,Jul,3,12.51,1
+CUST-0206,40,Male,North,Premium,Email,2024-05-05,Product A,2,49.99,196.8,19,6.5,0.37,4.0,0,5,May,2,10.36,1
+CUST-0207,27,Male,North,Basic,Social Media,2024-06-04,Product A,1,49.99,46.97,1,3.9,0.1,2.0,0,6,Jun,2,46.97,0
+CUST-0208,58,Female,North,Standard,Social Media,2024-10-25,Product B,6,89.99,63.03,6,7.0,0.27,3.0,1,10,Oct,4,10.5,0
+CUST-0209,55,Male,West,Standard,Referral,2024-03-14,Product E,2,64.99,95.28,10,7.7,0.35,3.0,0,3,Mar,1,9.53,0
+CUST-0210,68,Other,South,Standard,Organic Search,2024-09-30,Product B,3,89.99,124.76,1,7.0,0.31,4.0,1,9,Sep,3,124.76,1
+CUST-0211,30,Male,North,Standard,Email,2024-09-10,Product A,3,49.99,75.97,9,5.0,0.26,3.0,0,9,Sep,3,8.44,0
+CUST-0212,34,Female,West,Basic,Social Media,2024-08-02,Product C,2,29.99,27.06,3,2.0,0.17,2.0,1,8,Aug,3,9.02,0
+CUST-0213,62,Male,East,Standard,Email,2024-09-08,Product C,3,29.99,69.42,10,9.4,0.37,4.0,0,9,Sep,3,6.94,0
+CUST-0214,47,Female,North,Standard,Paid Ads,2024-12-22,Product A,2,49.99,98.51,7,5.9,0.33,4.0,0,12,Dec,4,14.07,0
+CUST-0215,29,Other,West,Premium,Organic Search,2024-11-22,Product B,3,89.99,99.15,17,7.5,0.54,4.0,0,11,Nov,4,5.83,0
+CUST-0216,69,Other,North,Standard,Email,2024-02-18,Product C,4,29.99,74.39,7,6.4,0.31,4.0,0,2,Feb,1,10.63,0
+CUST-0217,58,Other,South,Basic,Paid Ads,2024-03-05,Product C,5,29.99,26.61,7,6.3,0.19,5.0,1,3,Mar,1,3.8,0
+CUST-0218,36,Female,East,Premium,Email,2024-08-10,Product A,3,49.99,163.47,17,10.6,0.55,4.0,0,8,Aug,3,9.62,1
+CUST-0219,43,Other,South,Standard,Paid Ads,2024-06-19,Product B,3,89.99,106.0,9,3.4,0.31,4.0,0,6,Jun,2,11.78,0
+CUST-0220,68,Other,South,Standard,Paid Ads,2024-03-01,Product C,1,29.99,98.37,2,4.5,0.25,3.0,0,3,Mar,1,49.18,0
+CUST-0221,68,Female,West,Basic,Paid Ads,2024-01-21,Product C,4,29.99,26.41,8,6.2,0.16,3.0,0,1,Jan,1,3.3,0
+CUST-0222,24,Male,North,Premium,Email,2024-01-04,Product B,4,89.99,191.13,20,11.8,0.57,4.0,1,1,Jan,1,9.56,1
+CUST-0223,57,Male,South,Standard,Organic Search,2024-03-16,Product D,1,119.99,57.73,7,7.8,0.3,3.0,0,3,Mar,1,8.25,0
+CUST-0224,60,Male,West,Standard,Social Media,2024-11-20,Product A,2,49.99,116.06,12,5.6,0.36,4.0,0,11,Nov,4,9.67,1
+CUST-0225,67,Female,South,Basic,Email,2024-02-21,Product B,3,89.99,34.42,2,1.4,0.24,3.0,0,2,Feb,1,17.21,0
+CUST-0226,37,Male,North,Premium,Email,2024-04-04,Product E,5,64.99,269.22,17,8.7,0.47,4.0,0,4,Apr,2,15.84,1
+CUST-0227,54,Female,South,Standard,Organic Search,2024-09-24,Product C,1,29.99,98.99,12,6.6,0.37,3.0,1,9,Sep,3,8.25,0
+CUST-0228,22,Male,South,Basic,Social Media,2024-01-08,Product B,3,89.99,55.44,2,4.4,0.19,3.0,0,1,Jan,1,27.72,0
+CUST-0229,67,Other,South,Standard,Email,2024-07-30,Product A,3,49.99,54.06,13,4.4,0.35,3.0,0,7,Jul,3,4.16,0
+CUST-0230,45,Male,West,Premium,Referral,2024-01-03,Product A,1,49.99,88.01,16,11.2,0.39,4.0,1,1,Jan,1,5.5,0
+CUST-0231,26,Male,West,Standard,Email,2024-08-29,Product B,3,89.99,76.78,11,7.4,0.29,4.0,1,8,Aug,3,6.98,0
+CUST-0232,41,Other,West,Standard,Paid Ads,2024-12-21,Product C,1,29.99,83.59,7,5.7,0.41,3.0,0,12,Dec,4,11.94,0
+CUST-0233,47,Male,South,Standard,Paid Ads,2024-12-08,Product D,3,119.99,78.18,8,5.6,0.3,3.0,0,12,Dec,4,9.77,0
+CUST-0234,18,Other,West,Standard,Paid Ads,2024-11-29,Product D,1,119.99,55.93,16,5.6,0.24,4.0,0,11,Nov,4,3.5,0
+CUST-0235,49,Other,East,Standard,Email,2024-11-07,Product C,4,29.99,105.2,8,6.9,0.45,3.0,1,11,Nov,4,13.15,0
+CUST-0236,27,Female,East,Basic,Organic Search,2024-02-29,Product A,2,49.99,36.12,3,5.9,0.2,4.0,1,2,Feb,1,12.04,0
+CUST-0237,35,Other,South,Standard,Paid Ads,2024-10-17,Product A,3,49.99,83.54,4,9.8,0.43,4.0,0,10,Oct,4,20.88,0
+CUST-0238,56,Male,North,Basic,Organic Search,2024-01-08,Product C,2,29.99,23.47,1,1.6,0.09,2.0,0,1,Jan,1,23.47,0
+CUST-0239,42,Other,South,Standard,Email,2024-12-16,Product C,4,29.99,99.29,3,5.6,0.22,4.0,0,12,Dec,4,33.1,0
+CUST-0240,38,Male,West,Standard,Organic Search,2024-05-14,Product A,2,49.99,127.7,14,7.7,0.3,3.0,0,5,May,2,9.12,1
+CUST-0241,27,Female,North,Basic,Social Media,2024-10-19,Product C,3,29.99,34.34,8,1.3,0.08,3.0,1,10,Oct,4,4.29,0
+CUST-0242,52,Other,North,Standard,Email,2024-02-13,Product D,1,119.99,80.55,4,3.6,0.29,3.0,0,2,Feb,1,20.14,0
+CUST-0243,37,Other,East,Basic,Organic Search,2024-11-06,Product E,4,64.99,52.17,4,1.6,0.12,2.0,1,11,Nov,4,13.04,0
+CUST-0244,68,Male,West,Standard,Organic Search,2024-07-16,Product B,1,89.99,56.05,8,7.5,0.34,4.0,0,7,Jul,3,7.01,0
+CUST-0245,55,Other,South,Basic,Paid Ads,2024-09-23,Product C,2,29.99,37.63,1,6.3,0.11,4.0,0,9,Sep,3,37.63,0
+CUST-0246,30,Other,East,Standard,Social Media,2024-04-18,Product A,1,49.99,116.28,4,7.3,0.24,4.0,0,4,Apr,2,29.07,1
+CUST-0247,43,Male,North,Premium,Organic Search,2024-09-21,Product B,2,89.99,192.04,16,14.0,0.59,5.0,0,9,Sep,3,12.0,1
+CUST-0248,58,Other,North,Premium,Email,2024-08-25,Product C,1,29.99,11.18,16,10.1,0.5,5.0,0,8,Aug,3,0.7,0
+CUST-0249,24,Male,West,Basic,Email,2024-01-18,Product C,5,29.99,59.12,5,5.5,0.23,2.0,1,1,Jan,1,11.82,0
+CUST-0250,67,Male,North,Standard,Paid Ads,2024-05-23,Product C,1,29.99,96.73,10,8.0,0.21,2.0,0,5,May,2,9.67,0
+CUST-0251,20,Other,North,Standard,Social Media,2024-06-22,Product B,4,89.99,138.24,10,5.4,0.41,3.0,0,6,Jun,2,13.82,1
+CUST-0252,63,Other,North,Standard,Paid Ads,2024-08-22,Product C,1,29.99,118.32,9,7.4,0.42,3.0,0,8,Aug,3,13.15,1
+CUST-0253,25,Other,South,Basic,Referral,2024-12-27,Product E,4,64.99,54.81,5,6.8,0.22,4.0,0,12,Dec,4,10.96,0
+CUST-0254,29,Male,South,Standard,Referral,2024-08-17,Product B,1,89.99,31.91,6,7.2,0.37,4.0,0,8,Aug,3,5.32,0
+CUST-0255,34,Female,West,Basic,Paid Ads,2024-06-29,Product B,4,89.99,57.79,3,1.0,0.08,3.0,1,6,Jun,2,19.26,0
+CUST-0256,21,Female,South,Standard,Social Media,2024-02-21,Product E,3,64.99,82.16,4,7.5,0.33,4.0,1,2,Feb,1,20.54,0
+CUST-0257,66,Female,South,Premium,Paid Ads,2024-11-30,Product A,5,49.99,219.18,20,14.0,0.56,5.0,0,11,Nov,4,10.96,1
+CUST-0258,28,Other,South,Premium,Organic Search,2024-08-13,Product B,2,89.99,122.42,17,15.0,0.54,3.0,0,8,Aug,3,7.2,1
+CUST-0259,69,Female,East,Standard,Paid Ads,2024-01-19,Product D,1,119.99,65.71,11,6.2,0.3,4.0,1,1,Jan,1,5.97,0
+CUST-0260,67,Male,East,Basic,Organic Search,2024-08-16,Product E,4,64.99,47.05,1,5.4,0.18,4.0,0,8,Aug,3,47.05,0
+CUST-0261,39,Male,South,Basic,Organic Search,2024-06-14,Product B,4,89.99,44.28,2,3.5,0.17,2.0,0,6,Jun,2,22.14,0
+CUST-0262,29,Female,West,Basic,Referral,2024-08-19,Product A,4,49.99,47.57,1,2.2,0.16,3.0,0,8,Aug,3,47.57,0
+CUST-0263,27,Female,East,Standard,Social Media,2024-01-14,Product B,2,89.99,67.73,9,4.4,0.33,5.0,0,1,Jan,1,7.53,0
+CUST-0264,38,Other,West,Premium,Organic Search,2024-08-21,Product C,2,29.99,108.83,13,11.4,0.51,3.0,0,8,Aug,3,8.37,0
+CUST-0265,53,Female,East,Standard,Email,2024-09-01,Product B,5,89.99,83.14,12,6.9,0.25,4.0,0,9,Sep,3,6.93,0
+CUST-0266,33,Other,North,Premium,Organic Search,2024-05-01,Product C,2,29.99,274.960318,23,14.0,0.46,5.0,0,5,May,2,11.95,1
+CUST-0267,27,Male,North,Standard,Social Media,2024-11-23,Product B,1,89.99,85.33,9,9.9,0.32,4.0,1,11,Nov,4,9.48,0
+CUST-0268,29,Male,North,Basic,Email,2024-07-03,Product C,3,29.99,45.21,7,7.3,0.21,2.0,0,7,Jul,3,6.46,0
+CUST-0269,51,Other,East,Basic,Organic Search,2024-04-27,Product C,3,29.99,54.22,5,8.4,0.32,3.0,0,4,Apr,2,10.84,0
+CUST-0270,66,Male,South,Basic,Paid Ads,2024-05-20,Product A,3,49.99,25.74,6,4.3,0.3,3.0,1,5,May,2,4.29,0
+CUST-0271,30,Male,North,Basic,Email,2024-01-06,Product B,3,89.99,41.46,3,3.4,0.13,4.0,1,1,Jan,1,13.82,0
+CUST-0272,39,Female,North,Premium,Social Media,2024-05-24,Product A,3,49.99,95.08,14,13.6,0.54,4.0,0,5,May,2,6.79,0
+CUST-0273,60,Other,East,Basic,Email,2024-05-16,Product C,4,29.99,32.97,1,3.5,0.18,3.0,1,5,May,2,32.97,0
+CUST-0274,54,Male,North,Basic,Email,2024-10-31,Product C,2,29.99,74.48,1,4.8,0.12,2.0,0,10,Oct,4,74.48,0
+CUST-0275,40,Female,West,Basic,Social Media,2024-05-05,Product B,2,89.99,50.62,5,1.0,0.27,2.0,0,5,May,2,10.12,0
+CUST-0276,36,Other,West,Standard,Email,2024-02-25,Product A,2,49.99,127.54,12,6.5,0.32,3.0,0,2,Feb,1,10.63,1
+CUST-0277,19,Female,East,Basic,Organic Search,2024-05-04,Product A,3,49.99,19.61,3,5.8,0.09,2.0,0,5,May,2,6.54,0
+CUST-0278,19,Other,West,Basic,Email,2024-02-19,Product A,3,49.99,59.41,3,4.4,0.13,4.0,0,2,Feb,1,19.8,0
+CUST-0279,51,Male,South,Standard,Paid Ads,2024-05-02,Product C,1,29.99,80.12,8,10.2,0.27,3.0,0,5,May,2,10.02,0
+CUST-0280,25,Female,North,Basic,Email,2024-08-26,Product B,4,89.99,64.92,1,3.6,0.17,3.0,0,8,Aug,3,64.92,0
+CUST-0281,52,Female,East,Basic,Email,2024-10-30,Product E,1,64.99,74.55,1,6.1,0.16,3.0,1,10,Oct,4,74.55,0
+CUST-0282,70,Other,East,Premium,Referral,2024-01-10,Product B,2,89.99,103.06,22,12.5,0.44,3.0,0,1,Jan,1,4.68,0
+CUST-0283,43,Female,West,Basic,Organic Search,2024-01-27,Product C,4,29.99,49.08,5,1.0,0.13,2.0,0,1,Jan,1,9.82,0
+CUST-0284,70,Female,North,Basic,Referral,2024-07-24,Product B,3,89.99,66.33,1,3.9,0.09,2.0,0,7,Jul,3,66.33,0
+CUST-0285,45,Female,East,Standard,Email,2024-12-05,Product D,4,119.99,54.54,2,7.2,0.28,4.0,0,12,Dec,4,27.27,0
+CUST-0286,50,Female,East,Standard,Organic Search,2024-12-08,Product A,4,49.99,105.44,9,8.3,0.29,4.0,1,12,Dec,4,11.72,0
+CUST-0287,69,Female,West,Standard,Organic Search,2024-01-21,Product B,2,89.99,97.7,4,9.9,0.3,4.0,1,1,Jan,1,24.42,0
+CUST-0288,57,Female,West,Premium,Social Media,2024-02-21,Product C,1,29.99,238.02,18,12.1,0.4,5.0,0,2,Feb,1,13.22,1
+CUST-0289,37,Other,West,Basic,Paid Ads,2024-06-26,Product C,2,29.99,20.28,1,1.0,0.04,3.0,0,6,Jun,2,20.28,0
+CUST-0290,23,Female,North,Basic,Organic Search,2024-08-26,Product B,5,89.99,57.79,8,3.1,0.18,3.0,0,8,Aug,3,7.22,0
+CUST-0291,54,Female,South,Basic,Social Media,2024-05-27,Product B,1,89.99,26.56,9,5.5,0.26,3.0,1,5,May,2,2.95,0
+CUST-0292,59,Other,East,Standard,Organic Search,2024-07-16,Product C,4,29.99,102.86,10,6.2,0.27,4.0,0,7,Jul,3,10.29,0
+CUST-0293,48,Other,South,Basic,Social Media,2024-06-07,Product B,3,89.99,52.08,5,1.8,0.23,3.0,1,6,Jun,2,10.42,0
+CUST-0294,18,Female,South,Basic,Email,2024-06-29,Product E,1,64.99,54.4,1,3.4,0.32,4.0,1,6,Jun,2,54.4,0
+CUST-0295,31,Female,North,Premium,Social Media,2024-05-31,Product A,2,49.99,182.44,22,11.9,0.39,5.0,1,5,May,2,8.29,1
+CUST-0296,60,Other,South,Standard,Email,2024-02-01,Product A,2,49.99,112.59,3,7.6,0.31,3.0,0,2,Feb,1,37.53,1
+CUST-0297,61,Other,East,Basic,Social Media,2024-03-20,Product B,1,89.99,58.25,2,1.3,0.21,3.0,0,3,Mar,1,29.12,0
+CUST-0298,70,Female,North,Premium,Email,2024-09-22,Product A,2,49.99,204.23,26,10.0,0.55,4.0,0,9,Sep,3,7.86,1
+CUST-0299,44,Other,East,Basic,Social Media,2024-02-22,Product C,2,29.99,48.87,1,1.6,0.16,3.0,1,2,Feb,1,48.87,0
+CUST-0300,44,Female,East,Standard,Organic Search,2024-05-23,Product E,4,64.99,70.52,11,5.8,0.44,4.0,0,5,May,2,6.41,0
+CUST-0301,64,Female,North,Basic,Organic Search,2024-06-29,Product A,3,49.99,62.79,4,1.4,0.14,4.0,1,6,Jun,2,15.7,0
+CUST-0302,68,Female,West,Basic,Email,2024-09-12,Product A,1,49.99,28.03,6,1.0,0.05,2.0,0,9,Sep,3,4.67,0
+CUST-0303,55,Male,South,Basic,Email,2024-04-28,Product E,3,64.99,51.63,6,2.6,0.04,4.0,1,4,Apr,2,8.6,0
+CUST-0304,31,Female,North,Basic,Social Media,2024-08-06,Product E,3,64.99,49.88,4,5.7,0.2,3.0,0,8,Aug,3,12.47,0
+CUST-0305,52,Other,North,Standard,Referral,2024-06-08,Product C,4,29.99,129.69,4,6.2,0.4,4.0,0,6,Jun,2,32.42,1
+CUST-0306,42,Other,South,Basic,Organic Search,2024-08-25,Product B,3,89.99,8.79,4,4.6,0.09,5.0,1,8,Aug,3,2.2,0
+CUST-0307,51,Other,West,Premium,Social Media,2024-04-27,Product C,3,29.99,183.93,23,11.6,0.57,5.0,0,4,Apr,2,8.0,1
+CUST-0308,30,Female,East,Premium,Referral,2024-08-03,Product C,1,29.99,202.63,18,12.8,0.55,3.0,0,8,Aug,3,11.26,1
+CUST-0309,28,Male,West,Premium,Email,2024-07-04,Product C,3,29.99,272.91,16,10.2,0.5,4.0,0,7,Jul,3,17.06,1
+CUST-0310,62,Male,North,Premium,Organic Search,2024-06-24,Product D,6,119.99,192.32,15,12.5,0.34,5.0,0,6,Jun,2,12.82,1
+CUST-0311,70,Other,North,Basic,Paid Ads,2024-09-18,Product A,2,49.99,47.09,7,4.0,0.22,2.0,1,9,Sep,3,6.73,0
+CUST-0312,40,Male,West,Standard,Email,2024-10-18,Product E,1,64.99,114.74,7,4.7,0.36,4.0,0,10,Oct,4,16.39,1
+CUST-0313,63,Male,North,Standard,Email,2024-12-19,Product A,4,49.99,71.18,9,4.6,0.42,4.0,0,12,Dec,4,7.91,0
+CUST-0314,30,Other,West,Premium,Email,2024-03-30,Product A,1,49.99,109.25,17,12.4,0.51,3.0,0,3,Mar,1,6.43,1
+CUST-0315,54,Male,East,Basic,Paid Ads,2024-04-11,Product A,6,49.99,51.69,7,3.6,0.19,2.0,0,4,Apr,2,7.38,0
+CUST-0316,24,Male,West,Basic,Referral,2024-02-08,Product A,1,49.99,62.04,4,7.3,0.13,3.0,1,2,Feb,1,15.51,0
+CUST-0317,61,Female,West,Basic,Social Media,2024-10-23,Product D,1,119.99,39.42,7,1.7,0.18,3.0,1,10,Oct,4,5.63,0
+CUST-0318,55,Female,West,Standard,Referral,2024-02-02,Product C,6,29.99,72.79,8,3.6,0.2,3.0,0,2,Feb,1,9.1,0
+CUST-0319,46,Male,West,Premium,Email,2024-01-28,Product D,2,119.99,263.19,20,13.6,0.5,4.0,0,1,Jan,1,13.16,1
+CUST-0320,18,Male,North,Standard,Organic Search,2024-08-21,Product B,2,89.99,72.8,9,9.2,0.35,3.0,0,8,Aug,3,8.09,0
+CUST-0321,61,Other,East,Standard,Email,2024-07-18,Product C,3,29.99,59.69,5,8.2,0.38,2.0,0,7,Jul,3,11.94,0
+CUST-0322,19,Female,South,Standard,Paid Ads,2024-05-04,Product C,3,29.99,57.25,3,9.2,0.31,5.0,1,5,May,2,19.08,0
+CUST-0323,53,Male,South,Standard,Social Media,2024-07-04,Product C,2,29.99,78.72,7,8.3,0.21,4.0,1,7,Jul,3,11.25,0
+CUST-0324,45,Female,West,Basic,Referral,2024-06-28,Product B,2,89.99,28.43,2,2.7,0.2,5.0,0,6,Jun,2,14.22,0
+CUST-0325,35,Male,West,Standard,Email,2024-12-06,Product C,2,29.99,103.25,5,8.5,0.36,5.0,1,12,Dec,4,20.65,0
+CUST-0326,52,Female,North,Basic,Email,2024-03-06,Product C,1,29.99,29.82,6,3.4,0.24,2.0,0,3,Mar,1,4.97,0
+CUST-0327,31,Other,North,Premium,Referral,2024-07-26,Product D,3,119.99,274.960318,15,8.1,0.53,5.0,0,7,Jul,3,18.33,1
+CUST-0328,32,Female,East,Basic,Social Media,2024-08-19,Product D,1,119.99,39.01,2,2.8,0.11,4.0,0,8,Aug,3,19.5,0
+CUST-0329,52,Other,North,Standard,Social Media,2024-05-06,Product C,3,29.99,56.44,12,5.7,0.24,4.0,0,5,May,2,4.7,0
+CUST-0330,52,Male,West,Standard,Paid Ads,2024-05-18,Product E,4,64.99,91.19,7,4.3,0.3,4.0,0,5,May,2,13.03,0
+CUST-0331,18,Male,North,Standard,Paid Ads,2024-07-18,Product A,1,49.99,110.21,5,4.4,0.34,3.0,0,7,Jul,3,22.04,1
+CUST-0332,22,Other,West,Standard,Paid Ads,2024-10-14,Product C,3,29.99,78.13,10,5.2,0.33,3.0,0,10,Oct,4,7.81,0
+CUST-0333,23,Female,North,Standard,Organic Search,2024-04-25,Product C,4,29.99,83.49,13,7.6,0.32,3.0,0,4,Apr,2,6.42,0
+CUST-0334,35,Female,East,Basic,Social Media,2024-03-31,Product C,3,29.99,50.91,1,4.7,0.13,3.0,1,3,Mar,1,50.91,0
+CUST-0335,60,Other,West,Standard,Social Media,2024-12-26,Product B,3,89.99,82.43,7,8.8,0.35,3.0,0,12,Dec,4,11.78,0
+CUST-0336,29,Male,West,Standard,Email,2024-05-29,Product A,2,49.99,84.03,11,6.7,0.17,4.0,1,5,May,2,7.64,0
+CUST-0337,20,Male,South,Premium,Referral,2024-11-07,Product A,1,49.99,179.75,19,14.9,0.51,5.0,0,11,Nov,4,9.46,1
+CUST-0338,58,Other,North,Standard,Referral,2024-11-22,Product C,4,29.99,78.59,7,9.8,0.29,4.0,0,11,Nov,4,11.23,0
+CUST-0339,45,Other,North,Premium,Paid Ads,2024-12-09,Product E,1,64.99,114.57,20,9.4,0.5,4.0,0,12,Dec,4,5.73,1
+CUST-0340,20,Female,North,Basic,Social Media,2024-10-26,Product D,2,119.99,24.89,1,3.9,0.18,2.0,0,10,Oct,4,24.89,0
+CUST-0341,67,Other,East,Premium,Social Media,2024-06-25,Product C,3,29.99,109.02,16,14.6,0.54,4.0,0,6,Jun,2,6.81,0
+CUST-0342,35,Other,East,Standard,Email,2024-09-26,Product D,2,119.99,95.59,4,8.3,0.32,3.0,1,9,Sep,3,23.9,0
+CUST-0343,50,Male,South,Basic,Email,2024-01-28,Product C,3,29.99,24.74,10,1.0,0.18,3.0,0,1,Jan,1,2.47,0
+CUST-0344,66,Other,South,Standard,Paid Ads,2024-04-06,Product A,3,49.99,80.52,15,8.5,0.26,4.0,1,4,Apr,2,5.37,0
+CUST-0345,67,Female,East,Basic,Referral,2024-11-22,Product A,2,49.99,61.65,1,2.4,0.14,3.0,1,11,Nov,4,61.65,0
+CUST-0346,23,Female,South,Standard,Organic Search,2024-04-13,Product E,2,64.99,114.19,13,8.5,0.18,4.0,0,4,Apr,2,8.78,1
+CUST-0347,63,Other,East,Premium,Organic Search,2024-05-03,Product B,1,89.99,111.33,18,10.9,0.49,4.0,1,5,May,2,6.18,1
+CUST-0348,26,Other,North,Basic,Social Media,2024-12-28,Product A,4,49.99,80.6,1,2.9,0.11,3.0,1,12,Dec,4,80.6,0
+CUST-0349,66,Female,South,Standard,Email,2024-03-27,Product A,4,49.99,110.11,10,6.9,0.28,3.0,0,3,Mar,1,11.01,1
+CUST-0350,25,Female,East,Standard,Social Media,2024-12-19,Product C,3,29.99,77.38,7,5.5,0.37,3.0,0,12,Dec,4,11.05,0
+CUST-0351,30,Female,North,Premium,Referral,2024-02-26,Product B,1,89.99,119.25,13,11.9,0.58,5.0,0,2,Feb,1,9.17,1
+CUST-0352,36,Female,North,Standard,Referral,2024-03-27,Product C,2,29.99,70.64,3,7.0,0.27,2.0,0,3,Mar,1,23.55,0
+CUST-0353,65,Female,West,Basic,Organic Search,2024-06-18,Product D,2,119.99,44.26,10,4.6,0.21,3.0,0,6,Jun,2,4.43,0
+CUST-0354,30,Other,South,Premium,Referral,2024-10-05,Product D,3,119.99,142.27,18,11.6,0.57,5.0,0,10,Oct,4,7.9,1
+CUST-0355,59,Male,North,Standard,Social Media,2024-05-05,Product A,3,49.99,61.13,4,7.4,0.3,4.0,1,5,May,2,15.28,0
+CUST-0356,41,Male,North,Premium,Email,2024-04-05,Product C,4,29.99,133.96,16,9.4,0.63,5.0,0,4,Apr,2,8.37,1
+CUST-0357,65,Female,North,Standard,Paid Ads,2024-11-11,Product C,3,29.99,108.99,7,8.5,0.25,2.0,0,11,Nov,4,15.57,0
+CUST-0358,53,Other,East,Standard,Email,2024-07-08,Product B,3,89.99,123.79,7,5.0,0.25,4.0,0,7,Jul,3,17.68,1
+CUST-0359,21,Other,South,Standard,Paid Ads,2024-04-20,Product A,4,49.99,90.59,7,10.6,0.36,2.0,0,4,Apr,2,12.94,0
+CUST-0360,27,Male,West,Basic,Organic Search,2024-12-18,Product E,2,64.99,34.33,2,4.2,0.18,4.0,1,12,Dec,4,17.16,0
+CUST-0361,48,Other,South,Basic,Organic Search,2024-04-07,Product B,2,89.99,49.93,1,4.8,0.26,3.0,1,4,Apr,2,49.93,0
+CUST-0362,27,Male,South,Standard,Social Media,2024-05-25,Product A,2,49.99,73.97,9,7.0,0.37,3.0,1,5,May,2,8.22,0
+CUST-0363,18,Male,South,Basic,Paid Ads,2024-12-07,Product B,3,89.99,48.98,2,8.3,0.11,2.0,0,12,Dec,4,24.49,0
+CUST-0364,69,Other,South,Standard,Organic Search,2024-10-15,Product B,2,89.99,110.8,8,7.0,0.29,4.0,0,10,Oct,4,13.85,1
+CUST-0365,45,Other,South,Standard,Email,2024-09-30,Product A,2,49.99,104.16,8,8.9,0.21,3.0,0,9,Sep,3,13.02,0
+CUST-0366,69,Female,West,Basic,Email,2024-01-31,Product C,3,29.99,50.02,2,1.0,0.17,3.0,0,1,Jan,1,25.01,0
+CUST-0367,48,Male,North,Premium,Email,2024-12-02,Product B,1,89.99,166.42,16,13.2,0.62,4.0,0,12,Dec,4,10.4,1
+CUST-0368,32,Other,East,Basic,Paid Ads,2024-12-13,Product C,3,29.99,50.87,3,7.8,0.11,3.0,0,12,Dec,4,16.96,0
+CUST-0369,41,Male,South,Basic,Email,2024-09-28,Product B,1,89.99,67.73,7,6.7,0.21,2.0,1,9,Sep,3,9.68,0
+CUST-0370,32,Male,West,Standard,Social Media,2024-05-09,Product B,1,89.99,70.44,10,4.9,0.26,4.0,0,5,May,2,7.04,0
+CUST-0371,32,Male,South,Standard,Email,2024-10-04,Product C,1,29.99,52.81,7,11.0,0.17,3.0,0,10,Oct,4,7.54,0
+CUST-0372,61,Male,South,Basic,Social Media,2024-02-07,Product C,1,29.99,43.08,7,3.5,0.1,3.0,0,2,Feb,1,6.15,0
+CUST-0373,47,Male,West,Basic,Organic Search,2024-12-17,Product A,1,49.99,39.96,3,5.8,0.28,3.0,0,12,Dec,4,13.32,0
+CUST-0374,41,Other,East,Standard,Email,2024-11-12,Product A,3,49.99,63.89,4,9.5,0.31,3.0,1,11,Nov,4,15.97,0
+CUST-0375,47,Male,East,Premium,Organic Search,2024-06-02,Product D,5,119.99,181.3,16,11.8,0.61,4.0,0,6,Jun,2,11.33,1
+CUST-0376,64,Other,West,Basic,Organic Search,2024-06-30,Product D,2,119.99,66.37,3,2.3,0.25,3.0,1,6,Jun,2,22.12,0
+CUST-0377,70,Other,West,Basic,Email,2024-05-10,Product C,1,29.99,47.72,8,3.7,0.28,2.0,1,5,May,2,5.96,0
+CUST-0378,20,Male,South,Basic,Paid Ads,2024-11-05,Product A,2,49.99,36.55,2,1.3,0.2,3.0,1,11,Nov,4,18.27,0
+CUST-0379,34,Male,East,Standard,Email,2024-06-30,Product A,1,49.99,96.48,6,4.2,0.37,4.0,0,6,Jun,2,16.08,0
+CUST-0380,49,Other,West,Premium,Referral,2024-02-26,Product B,1,89.99,125.77,14,8.3,0.61,4.0,0,2,Feb,1,8.98,1
+CUST-0381,27,Female,South,Standard,Email,2024-10-28,Product E,6,64.99,114.59,7,5.2,0.26,4.0,0,10,Oct,4,16.37,1
+CUST-0382,19,Male,West,Standard,Social Media,2024-06-24,Product C,3,29.99,62.89,5,6.4,0.31,3.0,0,6,Jun,2,12.58,0
+CUST-0383,29,Male,West,Basic,Social Media,2024-11-13,Product C,5,29.99,50.81,1,3.2,0.1,4.0,0,11,Nov,4,50.81,0
+CUST-0384,43,Male,South,Premium,Referral,2024-04-27,Product E,5,64.99,161.72,16,14.3,0.49,4.0,0,4,Apr,2,10.11,1
+CUST-0385,26,Female,North,Basic,Referral,2024-10-28,Product B,2,89.99,50.45,1,3.3,0.02,4.0,0,10,Oct,4,50.45,0
+CUST-0386,42,Male,South,Basic,Referral,2024-06-30,Product C,1,29.99,32.43,1,4.0,0.28,3.0,1,6,Jun,2,32.43,0
+CUST-0387,56,Male,South,Basic,Paid Ads,2024-01-24,Product A,2,49.99,36.6,1,3.9,0.14,2.0,0,1,Jan,1,36.6,0
+CUST-0388,40,Other,North,Basic,Paid Ads,2024-10-18,Product A,4,49.99,41.78,4,1.0,0.21,3.0,0,10,Oct,4,10.44,0
+CUST-0389,30,Male,West,Standard,Social Media,2024-08-06,Product C,1,29.99,67.22,8,9.0,0.27,4.0,0,8,Aug,3,8.4,0
+CUST-0390,61,Other,East,Premium,Email,2024-02-06,Product B,3,89.99,191.45,15,8.5,0.6,5.0,0,2,Feb,1,12.76,1
+CUST-0391,40,Female,East,Basic,Paid Ads,2024-10-08,Product C,2,29.99,66.25,3,7.0,0.19,3.0,0,10,Oct,4,22.08,0
+CUST-0392,33,Other,North,Premium,Organic Search,2024-04-30,Product C,4,29.99,274.960318,23,12.0,0.46,5.0,0,4,Apr,2,11.95,1
+CUST-0393,43,Male,South,Basic,Referral,2024-08-16,Product B,5,89.99,17.87,1,1.0,0.23,3.0,0,8,Aug,3,17.87,0
+CUST-0394,64,Male,North,Standard,Referral,2024-06-06,Product D,1,119.99,89.55,9,9.7,0.3,4.0,0,6,Jun,2,9.95,0
+CUST-0395,55,Other,East,Basic,Referral,2024-02-10,Product A,1,49.99,31.25,1,4.3,0.28,3.0,0,2,Feb,1,31.25,0
+CUST-0396,64,Other,South,Standard,Organic Search,2024-02-04,Product C,2,29.99,79.73,11,6.6,0.39,5.0,0,2,Feb,1,7.25,0
+CUST-0397,66,Female,West,Standard,Paid Ads,2024-03-25,Product A,1,49.99,114.42,9,4.6,0.31,4.0,0,3,Mar,1,12.71,1
+CUST-0398,56,Male,East,Standard,Social Media,2024-05-24,Product B,1,89.99,105.6,7,9.7,0.25,4.0,0,5,May,2,15.09,0
+CUST-0399,23,Male,West,Basic,Referral,2024-02-07,Product E,3,64.99,54.81,3,3.2,0.17,3.0,0,2,Feb,1,18.27,0
+CUST-0400,52,Female,North,Standard,Organic Search,2024-11-24,Product A,4,49.99,97.19,9,6.5,0.33,2.0,0,11,Nov,4,10.8,0
+CUST-0401,59,Female,West,Basic,Organic Search,2024-09-05,Product D,2,119.99,65.28,6,1.6,0.0,4.0,0,9,Sep,3,10.88,0
+CUST-0402,23,Female,West,Standard,Organic Search,2024-11-16,Product A,1,49.99,69.7,4,4.1,0.24,5.0,0,11,Nov,4,17.42,0
+CUST-0403,19,Other,West,Standard,Social Media,2024-06-11,Product B,3,89.99,104.19,6,9.9,0.18,4.0,0,6,Jun,2,17.36,0
+CUST-0404,28,Female,North,Basic,Paid Ads,2024-02-17,Product D,1,119.99,52.79,5,6.4,0.17,3.0,1,2,Feb,1,10.56,0
+CUST-0405,45,Other,North,Premium,Paid Ads,2024-06-25,Product A,3,49.99,120.38,14,13.7,0.52,4.0,0,6,Jun,2,8.6,1
+CUST-0406,32,Female,North,Basic,Referral,2024-11-12,Product B,4,89.99,31.11,1,5.9,0.16,3.0,1,11,Nov,4,31.11,0
+CUST-0407,53,Other,South,Standard,Organic Search,2024-05-22,Product A,2,49.99,91.24,6,8.1,0.4,2.0,0,5,May,2,15.21,0
+CUST-0408,24,Female,South,Basic,Referral,2024-12-01,Product A,1,49.99,36.02,1,1.0,0.02,2.0,0,12,Dec,4,36.02,0
+CUST-0409,19,Male,West,Basic,Paid Ads,2024-11-15,Product E,2,64.99,44.24,1,3.9,0.28,4.0,1,11,Nov,4,44.24,0
+CUST-0410,56,Male,North,Premium,Paid Ads,2024-07-06,Product C,1,29.99,70.65,23,11.3,0.59,4.0,0,7,Jul,3,3.07,0
+CUST-0411,40,Female,West,Standard,Social Media,2024-12-29,Product D,1,119.99,98.9,11,7.6,0.51,3.0,0,12,Dec,4,8.99,0
+CUST-0412,47,Male,South,Premium,Email,2024-04-18,Product A,4,49.99,110.33,16,12.3,0.59,4.0,0,4,Apr,2,6.9,1
+CUST-0413,61,Other,South,Standard,Email,2024-06-28,Product E,3,64.99,104.75,10,5.4,0.29,3.0,1,6,Jun,2,10.48,0
+CUST-0414,19,Female,East,Premium,Email,2024-05-08,Product E,4,64.99,241.98,13,13.0,0.5,4.0,1,5,May,2,18.61,1
+CUST-0415,59,Male,South,Basic,Organic Search,2024-05-22,Product A,2,49.99,21.24,7,3.9,0.15,2.0,1,5,May,2,3.03,0
+CUST-0416,67,Male,South,Basic,Organic Search,2024-05-16,Product C,4,29.99,52.95,4,2.7,0.18,3.0,0,5,May,2,13.24,0
+CUST-0417,33,Male,South,Premium,Email,2024-03-23,Product C,6,29.99,270.05,14,14.2,0.52,5.0,0,3,Mar,1,19.29,1
+CUST-0418,65,Male,East,Standard,Email,2024-07-03,Product E,3,64.99,128.83,16,7.6,0.43,4.0,1,7,Jul,3,8.05,1
+CUST-0419,61,Female,North,Basic,Organic Search,2024-01-13,Product C,1,29.99,62.96,5,3.9,0.07,3.0,0,1,Jan,1,12.59,0
+CUST-0420,50,Female,East,Premium,Referral,2024-06-29,Product A,4,49.99,152.44,19,10.8,0.58,4.0,0,6,Jun,2,8.02,1
+CUST-0421,39,Male,South,Basic,Social Media,2024-01-17,Product B,4,89.99,19.75,4,5.8,0.18,2.0,0,1,Jan,1,4.94,0
+CUST-0422,54,Male,East,Premium,Organic Search,2024-08-08,Product B,3,89.99,232.26,17,13.2,0.41,4.0,0,8,Aug,3,13.66,1
+CUST-0423,25,Other,West,Basic,Email,2024-09-06,Product A,4,49.99,38.44,1,5.8,0.24,3.0,0,9,Sep,3,38.44,0
+CUST-0424,58,Male,East,Basic,Referral,2024-10-06,Product A,2,49.99,42.45,4,3.0,0.17,3.0,0,10,Oct,4,10.61,0
+CUST-0425,31,Male,North,Standard,Social Media,2024-04-24,Product A,3,49.99,73.04,8,8.5,0.33,3.0,0,4,Apr,2,9.13,0
+CUST-0426,30,Female,West,Standard,Paid Ads,2024-09-17,Product C,3,29.99,37.01,6,6.4,0.35,2.0,1,9,Sep,3,6.17,0
+CUST-0427,59,Other,West,Basic,Email,2024-08-20,Product A,2,49.99,33.59,4,2.6,0.21,4.0,0,8,Aug,3,8.4,0
+CUST-0428,43,Female,North,Basic,Email,2024-08-04,Product E,1,64.99,52.86,2,3.9,0.0,3.0,1,8,Aug,3,26.43,0
+CUST-0429,69,Female,South,Basic,Social Media,2024-03-14,Product A,1,49.99,68.14,4,4.3,0.2,3.0,0,3,Mar,1,17.04,0
+CUST-0430,33,Other,South,Basic,Email,2024-04-11,Product B,5,89.99,43.2,6,6.9,0.18,3.0,0,4,Apr,2,7.2,0
+CUST-0431,43,Female,West,Premium,Referral,2024-12-21,Product D,4,119.99,216.05,15,12.7,0.58,4.0,0,12,Dec,4,14.4,1
+CUST-0432,48,Male,West,Standard,Social Media,2024-11-27,Product A,1,49.99,88.55,12,6.3,0.34,2.0,0,11,Nov,4,7.38,0
+CUST-0433,40,Female,South,Basic,Social Media,2024-12-30,Product A,1,49.99,26.65,5,3.0,0.15,3.0,1,12,Dec,4,5.33,0
+CUST-0434,58,Female,West,Standard,Email,2024-10-05,Product B,5,89.99,106.97,8,6.3,0.36,4.0,0,10,Oct,4,13.37,0
+CUST-0435,51,Other,North,Standard,Email,2024-10-28,Product A,2,49.99,98.4,7,5.9,0.46,3.0,0,10,Oct,4,14.06,0
+CUST-0436,51,Other,North,Premium,Social Media,2024-04-14,Product E,1,64.99,101.02,19,15.3,0.62,4.0,0,4,Apr,2,5.32,0
+CUST-0437,29,Female,South,Premium,Email,2024-11-23,Product E,2,64.99,170.41,18,9.3,0.6,4.0,0,11,Nov,4,9.47,1
+CUST-0438,41,Female,South,Standard,Social Media,2024-08-07,Product C,2,29.99,117.01,11,4.6,0.32,4.0,1,8,Aug,3,10.64,1
+CUST-0439,46,Female,North,Premium,Organic Search,2024-12-05,Product A,3,49.99,216.22,14,11.3,0.53,5.0,0,12,Dec,4,15.44,1
+CUST-0440,64,Other,South,Standard,Social Media,2024-03-30,Product A,1,49.99,72.24,8,11.8,0.34,4.0,0,3,Mar,1,9.03,0
+CUST-0441,57,Male,East,Basic,Email,2024-07-08,Product C,3,29.99,48.6,8,2.7,0.05,3.0,0,7,Jul,3,6.08,0
+CUST-0442,21,Male,North,Basic,Email,2024-10-29,Product A,2,49.99,40.08,2,5.0,0.17,2.0,1,10,Oct,4,20.04,0
+CUST-0443,46,Female,North,Standard,Organic Search,2024-02-16,Product A,1,49.99,93.36,6,5.4,0.37,3.0,0,2,Feb,1,15.56,0
+CUST-0444,20,Female,North,Basic,Email,2024-08-14,Product C,3,29.99,71.93,4,3.9,0.4,3.0,1,8,Aug,3,17.98,0
+CUST-0445,40,Other,North,Basic,Social Media,2024-05-02,Product B,2,89.99,35.37,5,6.3,0.11,2.0,0,5,May,2,7.07,0
+CUST-0446,22,Female,North,Basic,Paid Ads,2024-12-06,Product B,3,89.99,56.75,3,2.9,0.14,3.0,1,12,Dec,4,18.92,0
+CUST-0447,49,Female,South,Standard,Organic Search,2024-11-25,Product B,1,89.99,67.61,16,7.0,0.57,4.0,0,11,Nov,4,4.23,0
+CUST-0448,44,Male,South,Premium,Email,2024-08-30,Product C,2,29.99,164.18,19,11.9,0.66,5.0,0,8,Aug,3,8.64,1
+CUST-0449,65,Female,East,Premium,Organic Search,2024-04-12,Product A,2,49.99,242.08,22,11.9,0.58,4.0,0,4,Apr,2,11.0,1
+CUST-0450,25,Male,South,Standard,Email,2024-02-16,Product D,4,119.99,68.24,8,11.2,0.31,4.0,0,2,Feb,1,8.53,0
+CUST-0451,54,Male,East,Basic,Social Media,2024-08-20,Product A,2,49.99,42.77,4,4.0,0.16,2.0,1,8,Aug,3,10.69,0
+CUST-0452,55,Female,South,Premium,Social Media,2024-03-12,Product A,1,49.99,133.91,17,12.0,0.45,4.0,0,3,Mar,1,7.88,1
+CUST-0453,51,Female,East,Basic,Social Media,2024-01-04,Product C,2,29.99,57.36,4,6.7,0.22,3.0,1,1,Jan,1,14.34,0
+CUST-0454,60,Female,North,Premium,Organic Search,2024-06-01,Product B,3,89.99,102.5,14,11.0,0.48,5.0,0,6,Jun,2,7.32,0
+CUST-0455,42,Other,East,Basic,Paid Ads,2024-08-11,Product A,4,49.99,60.07,4,4.2,0.17,3.0,0,8,Aug,3,15.02,0
+CUST-0456,47,Male,North,Standard,Email,2024-12-02,Product B,4,89.99,102.28,9,4.6,0.16,3.0,0,12,Dec,4,11.36,0
+CUST-0457,63,Other,South,Basic,Referral,2024-10-11,Product A,3,49.99,42.84,3,5.5,0.29,3.0,0,10,Oct,4,14.28,0
+CUST-0458,20,Other,North,Premium,Social Media,2024-05-20,Product A,2,49.99,175.94,21,10.4,0.54,3.0,0,5,May,2,8.38,1
+CUST-0459,43,Male,South,Basic,Paid Ads,2024-08-15,Product C,1,29.99,43.61,7,5.0,0.22,3.0,1,8,Aug,3,6.23,0
+CUST-0460,26,Other,West,Basic,Organic Search,2024-02-06,Product B,1,89.99,51.19,1,3.7,0.24,3.0,0,2,Feb,1,51.19,0
+CUST-0461,49,Male,East,Standard,Paid Ads,2024-04-23,Product A,2,49.99,107.45,10,5.7,0.22,4.0,0,4,Apr,2,10.74,0
+CUST-0462,67,Male,East,Standard,Email,2024-04-15,Product B,3,89.99,90.67,5,6.3,0.39,4.0,0,4,Apr,2,18.13,0
+CUST-0463,32,Male,South,Basic,Email,2024-12-03,Product E,4,64.99,58.07,9,4.4,0.2,3.0,0,12,Dec,4,6.45,0
+CUST-0464,20,Female,East,Standard,Paid Ads,2024-03-22,Product E,2,64.99,90.08,10,7.9,0.21,4.0,0,3,Mar,1,9.01,0
+CUST-0465,37,Male,East,Basic,Paid Ads,2024-05-12,Product A,5,49.99,46.55,2,6.5,0.23,3.0,1,5,May,2,23.28,0
+CUST-0466,20,Male,South,Basic,Email,2024-06-16,Product B,2,89.99,22.27,2,3.2,0.15,4.0,1,6,Jun,2,11.14,0
+CUST-0467,47,Female,East,Standard,Email,2024-03-17,Product B,3,89.99,122.7,10,8.1,0.25,4.0,0,3,Mar,1,12.27,1
+CUST-0468,60,Female,West,Standard,Email,2024-04-17,Product C,3,29.99,74.47,10,5.7,0.28,3.0,0,4,Apr,2,7.45,0
+CUST-0469,66,Female,West,Basic,Email,2024-09-11,Product B,2,89.99,37.51,2,3.9,0.18,3.0,0,9,Sep,3,18.76,0
+CUST-0470,30,Other,West,Standard,Referral,2024-03-12,Product E,2,64.99,85.76,7,10.0,0.3,2.0,0,3,Mar,1,12.25,0
+CUST-0471,20,Other,North,Premium,Organic Search,2024-10-24,Product B,3,89.99,209.59,16,6.7,0.67,5.0,0,10,Oct,4,13.1,1
+CUST-0472,21,Male,North,Basic,Email,2024-03-29,Product C,1,29.99,63.71,4,2.9,0.32,4.0,1,3,Mar,1,15.93,0
+CUST-0473,68,Male,West,Basic,Referral,2024-06-01,Product A,4,49.99,53.84,9,4.0,0.18,3.0,0,6,Jun,2,5.98,0
+CUST-0474,56,Other,East,Standard,Paid Ads,2024-07-20,Product A,3,49.99,102.59,9,7.0,0.42,5.0,0,7,Jul,3,11.4,0
+CUST-0475,44,Female,East,Premium,Email,2024-10-22,Product D,5,119.99,213.6,14,11.5,0.47,5.0,0,10,Oct,4,15.26,1
+CUST-0476,60,Male,East,Standard,Email,2024-02-16,Product B,1,89.99,139.57,10,9.0,0.36,3.0,0,2,Feb,1,13.96,1
+CUST-0477,24,Male,North,Premium,Organic Search,2024-02-24,Product B,3,89.99,169.75,20,13.0,0.63,4.0,0,2,Feb,1,8.49,1
+CUST-0478,47,Male,North,Basic,Organic Search,2024-05-05,Product C,2,29.99,50.44,6,6.0,0.28,4.0,1,5,May,2,8.41,0
+CUST-0479,43,Other,North,Standard,Referral,2024-10-11,Product C,1,29.99,74.22,4,7.3,0.34,4.0,0,10,Oct,4,18.56,0
+CUST-0480,24,Male,East,Standard,Organic Search,2024-01-08,Product B,2,89.99,70.87,9,7.0,0.31,4.0,1,1,Jan,1,7.87,0
+CUST-0481,23,Other,East,Standard,Social Media,2024-03-28,Product E,2,64.99,113.23,8,4.3,0.28,4.0,1,3,Mar,1,14.15,1
+CUST-0482,36,Other,West,Basic,Paid Ads,2024-10-18,Product A,4,49.99,46.31,3,2.1,0.05,3.0,0,10,Oct,4,15.44,0
+CUST-0483,70,Other,West,Basic,Email,2024-05-05,Product C,3,29.99,37.85,3,6.3,0.23,3.0,1,5,May,2,12.62,0
+CUST-0484,70,Male,East,Standard,Email,2024-06-04,Product B,5,89.99,88.65,7,8.0,0.37,3.0,0,6,Jun,2,12.66,0
+CUST-0485,44,Male,North,Standard,Email,2024-07-27,Product B,2,89.99,104.96,4,7.5,0.29,3.0,1,7,Jul,3,26.24,0
+CUST-0486,69,Other,East,Standard,Paid Ads,2024-06-25,Product B,3,89.99,75.07,6,4.2,0.34,3.0,0,6,Jun,2,12.51,0
+CUST-0487,18,Other,West,Basic,Social Media,2024-09-02,Product C,2,29.99,62.39,1,3.2,0.16,3.0,1,9,Sep,3,62.39,0
+CUST-0488,30,Female,West,Basic,Social Media,2024-11-16,Product D,4,119.99,38.89,1,1.9,0.29,3.0,1,11,Nov,4,38.89,0
+CUST-0489,69,Female,East,Basic,Email,2024-09-09,Product B,4,89.99,37.09,2,5.7,0.18,3.0,0,9,Sep,3,18.55,0
+CUST-0490,65,Other,West,Standard,Email,2024-08-26,Product B,3,89.99,109.55,9,9.9,0.49,4.0,0,8,Aug,3,12.17,1
+CUST-0491,65,Female,North,Basic,Email,2024-10-30,Product A,1,49.99,34.91,10,6.4,0.16,3.0,0,10,Oct,4,3.49,0
+CUST-0492,33,Other,East,Premium,Paid Ads,2024-04-11,Product A,1,49.99,118.06,20,9.9,0.54,4.0,0,4,Apr,2,5.9,1
+CUST-0493,43,Female,West,Standard,Paid Ads,2024-12-05,Product E,3,64.99,110.82,5,8.7,0.32,2.0,0,12,Dec,4,22.16,1
+CUST-0494,23,Female,South,Standard,Social Media,2024-04-26,Product B,1,89.99,71.86,10,5.1,0.27,3.0,0,4,Apr,2,7.19,0
+CUST-0495,18,Female,North,Standard,Organic Search,2024-06-02,Product A,1,49.99,118.22,11,7.0,0.28,4.0,0,6,Jun,2,10.75,1
+CUST-0496,56,Female,South,Basic,Email,2024-06-02,Product E,2,64.99,26.61,1,2.9,0.13,2.0,0,6,Jun,2,26.61,0
+CUST-0497,36,Other,West,Premium,Social Media,2024-06-20,Product C,2,29.99,135.48,13,7.9,0.44,4.0,0,6,Jun,2,10.42,1
+CUST-0498,25,Female,East,Standard,Organic Search,2024-04-20,Product E,3,64.99,90.0,11,7.0,0.25,4.0,0,4,Apr,2,8.18,0
+CUST-0499,27,Female,North,Premium,Social Media,2024-07-04,Product A,5,49.99,146.17,24,15.9,0.57,5.0,0,7,Jul,3,6.09,1
+CUST-0500,49,Male,North,Basic,Paid Ads,2024-06-12,Product B,3,89.99,19.49,5,2.0,0.2,3.0,0,6,Jun,2,3.9,0
